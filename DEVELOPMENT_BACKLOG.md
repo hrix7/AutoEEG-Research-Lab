@@ -68,3 +68,13 @@ Reject overflowing spectral totals.
 
 1. Summarize paired spectral changes over finite scenarios without population intervals.
 2. Review official data terms/version/checksums and subject mapping before any real-data ingestion.
+
+
+## Completed — 2026-11-28
+
+Paired spectral summary. Summarizes injected-minus-clean alpha-fraction changes separately for artifact family/window across the existing fixed amplitude/noise/seed grid; explicit defined-pair counts and nulls, no threshold selection or population interval.
+
+## Next ordered work
+
+1. Review these conditional diagnostics before expanding experiments; keep descriptive scenarios separate from statistical uncertainty.
+2. Review exact public release/terms/checksums and participant mapping before real-data integration.

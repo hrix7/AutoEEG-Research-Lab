@@ -111,6 +111,23 @@ def diagnostic_spectra(samples,fs):
         summaries.append(dict(window=window,peak_hz=max(powers,key=powers.get) if total else None,alpha_fraction=sum(powers[f] for f in range(8,13))/total if total else None))
     return summaries
 
+def paired_spectral_summary(cases):
+    """Descriptive matched changes; undefined fractions are never imputed."""
+    groups = {}
+    for case in cases:
+        clean = {row['window']: row for row in case['clean_diagnostic_spectra']}
+        for row in case['diagnostic_spectra']:
+            a, b = clean[row['window']]['alpha_fraction'], row['alpha_fraction']
+            if any(v is not None and (isinstance(v,bool) or not isinstance(v,(int,float)) or not math.isfinite(v) or not 0<=v<=1) for v in (a,b)):
+                raise ValueError('finite alpha fractions in [0,1] or null required')
+            group = groups.setdefault((case['family'],row['window']), [])
+            if a is not None and b is not None: group.append(b-a)
+    return [dict(family=family,window=window,defined_pairs=len(values),
+                 mean_injected_minus_clean=mean(values) if values else None,
+                 minimum=min(values) if values else None,maximum=max(values) if values else None)
+            for (family,window),values in sorted(groups.items())]
+
+
 def artifact_noise_probe(config):
     """Separate fixed-seed paired noise probe; never tunes the primary rule."""
     fs=config['fs_hz'];n=fs*config['seconds'];cases=[]
@@ -125,7 +142,7 @@ def artifact_noise_probe(config):
                 for amplitude in (30,100,250):
                     x=[a+b for a,b in zip(base,artifact_component(fs,config['seconds'],family,amplitude))]
                     cases.append(dict(clean_diagnostic_spectra=clean_spectra,diagnostic_spectra=diagnostic_spectra(x,fs),seed=seed,noise_sd_uV=noise,family=family,amplitude_uV=amplitude,clean_rejected=clean_rejected,rejected=max(x)-min(x)>config['peak_to_peak_limit_uV'],signal_sha256=digest(encode(x))))
-    return dict(cases=cases,method='Three predeclared noise seeds seed+5000..5002; paired base noise across nine teaching artifacts and matched clean comparator. Fixed rejection threshold, no tuning. Separate RNG from primary epochs. Descriptive finite scenario grid, not population sensitivity or clinical validation.')
+    return dict(paired_alpha_fraction_summary=paired_spectral_summary(cases),cases=cases,method='Three predeclared noise seeds seed+5000..5002; paired base noise across nine teaching artifacts and matched clean comparator. Fixed rejection threshold, no tuning. Separate RNG from primary epochs. Descriptive finite scenario grid, not population sensitivity or clinical validation.')
 
 def artifact_family_probe(config):
     fs=config['fs_hz'];seconds=config['seconds'];n=fs*seconds

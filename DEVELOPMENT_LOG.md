@@ -80,3 +80,10 @@ Pre-publication validation: 32 full-suite tests passed; pipeline generation and 
 Reject an unrepresentable diagnostic power total even when every individual bin is finite, preventing a misleading zero/undefined alpha fraction. Mocked extreme finite-bin and representable-total tests verify fail-closed behavior without changing ordinary spectra.
 
 Pre-publication: 34 full-suite tests passed, regeneration and independent --verify, scoped diff/checksum review and git diff --check passed. Workflow policy tests included; no permission/workflow changes. Hosted validation followed after push.
+
+
+## 2026-11-28 — Paired spectral summary
+
+Summarizes injected-minus-clean alpha-fraction changes separately for artifact family/window across the existing fixed amplitude/noise/seed grid; explicit defined-pair counts and nulls, no threshold selection or population interval. Added independent boundary/oracle tests. Full-suite and regenerated artifact checks are required before publication; actual counts and hosted checks are reported in the portfolio development log.
+
+Pre-push evidence: 36 full-suite tests passed; pipeline generation and independent --verify passed; git diff --check passed. Generated primary data bytes remain unchanged. No clinical or population validation.

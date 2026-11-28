@@ -5,3 +5,6 @@ The generator creates 2-second, 128 Hz epochs with a 15 uV 10 Hz sinusoid, a 4 u
 All input data are generated locally by the committed `pipeline.py` from `config.json`. No public dataset is downloaded, no patient records are used, and no data license or access credential is required. The included CSV is a reproducible generated artifact, not collected biomedical measurements. `results/manifest.json` records SHA-256 checksums; `results/results.json` records configuration and generator source hashes. Python random.Random uses explicitly listed seeds. Exact bytes are verified within the same environment; floating-point last bits can vary across platforms. Reproduce on Python 3.11, ubuntu-24.04 for CI parity.
 
 Code and generated synthetic artifacts are released under the repository MIT license. Do not add identifiable health data to this repository. A future public-data extension must document dataset version, source URL, terms, checksum, access constraints, subject-level splits and exclusions before running.
+
+
+November 28 diagnostic extension: Summarizes injected-minus-clean alpha-fraction changes separately for artifact family/window across the existing fixed amplitude/noise/seed grid; explicit defined-pair counts and nulls, no threshold selection or population interval. Existing primary generator, seeds and detector/model settings are unchanged.
