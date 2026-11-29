@@ -87,3 +87,10 @@ Pre-publication: 34 full-suite tests passed, regeneration and independent --veri
 Summarizes injected-minus-clean alpha-fraction changes separately for artifact family/window across the existing fixed amplitude/noise/seed grid; explicit defined-pair counts and nulls, no threshold selection or population interval. Added independent boundary/oracle tests. Full-suite and regenerated artifact checks are required before publication; actual counts and hosted checks are reported in the portfolio development log.
 
 Pre-push evidence: 36 full-suite tests passed; pipeline generation and independent --verify passed; git diff --check passed. Generated primary data bytes remain unchanged. No clinical or population validation.
+
+
+## 2026-11-29 — Stratified paired spectra
+
+Separate amplitude/noise strata within each family/window instead of interpreting only pooled finite-grid averages. Reuses matched seed pairs, retains defined counts/nulls; no threshold or scenario selection. Independent boundary/oracle tests added. Actual full-suite/artifact validation recorded below before publication.
+
+Pre-push evidence: 37 full-suite tests passed, pipeline generation and independent --verify passed, git diff --check passed. Primary generated data bytes unchanged; platform floating-point differences in diagnostics remain distinct from source changes.

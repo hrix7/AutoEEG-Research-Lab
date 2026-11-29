@@ -78,3 +78,13 @@ Paired spectral summary. Summarizes injected-minus-clean alpha-fraction changes 
 
 1. Review these conditional diagnostics before expanding experiments; keep descriptive scenarios separate from statistical uncertainty.
 2. Review exact public release/terms/checksums and participant mapping before real-data integration.
+
+
+## Completed — 2026-11-29
+
+Stratified paired spectra. Separate amplitude/noise strata within each family/window instead of interpreting only pooled finite-grid averages. Reuses matched seed pairs, retains defined counts/nulls; no threshold or scenario selection.
+
+## Next ordered work
+
+1. Review conditional strata and failure patterns before changing methods; avoid selecting favorable scenarios.
+2. Review exact public-data release/terms/checksums/participant mapping before integration.

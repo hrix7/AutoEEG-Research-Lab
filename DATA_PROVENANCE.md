@@ -8,3 +8,6 @@ Code and generated synthetic artifacts are released under the repository MIT lic
 
 
 November 28 diagnostic extension: Summarizes injected-minus-clean alpha-fraction changes separately for artifact family/window across the existing fixed amplitude/noise/seed grid; explicit defined-pair counts and nulls, no threshold selection or population interval. Existing primary generator, seeds and detector/model settings are unchanged.
+
+
+November 29 extension: Separate amplitude/noise strata within each family/window instead of interpreting only pooled finite-grid averages. Reuses matched seed pairs, retains defined counts/nulls; no threshold or scenario selection. Primary generator, model/detector settings and seeds unchanged.
