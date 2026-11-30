@@ -11,3 +11,6 @@ November 28 diagnostic extension: Summarizes injected-minus-clean alpha-fraction
 
 
 November 29 extension: Separate amplitude/noise strata within each family/window instead of interpreting only pooled finite-grid averages. Reuses matched seed pairs, retains defined counts/nulls; no threshold or scenario selection. Primary generator, model/detector settings and seeds unchanged.
+
+
+November 30 numerical correction: Normalize DFT magnitude before squaring, divide square-root sampling/window factors separately, and compute phase from frequency/fs first. Large representable periodograms no longer fail or become zero solely from intermediate products; genuinely nonfinite output still fails. Generator inputs, primary data and predeclared seeds remain unchanged.

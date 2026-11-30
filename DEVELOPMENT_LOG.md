@@ -94,3 +94,10 @@ Pre-push evidence: 36 full-suite tests passed; pipeline generation and independe
 Separate amplitude/noise strata within each family/window instead of interpreting only pooled finite-grid averages. Reuses matched seed pairs, retains defined counts/nulls; no threshold or scenario selection. Independent boundary/oracle tests added. Actual full-suite/artifact validation recorded below before publication.
 
 Pre-push evidence: 37 full-suite tests passed, pipeline generation and independent --verify passed, git diff --check passed. Primary generated data bytes unchanged; platform floating-point differences in diagnostics remain distinct from source changes.
+
+
+## 2026-11-30 — Avoid intermediate spectral overflow
+
+Normalize DFT magnitude before squaring, divide square-root sampling/window factors separately, and compute phase from frequency/fs first. Large representable periodograms no longer fail or become zero solely from intermediate products; genuinely nonfinite output still fails. Independent analytic/boundary tests added. Full-suite and artifact validation recorded before publication.
+
+Pre-push validation: 39 full tests passed; pipeline generation and independent --verify passed; git diff --check passed. Primary generated data bytes unchanged.

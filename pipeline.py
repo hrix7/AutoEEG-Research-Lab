@@ -36,9 +36,13 @@ def spectral_power(signal, fs, frequency, window="rectangular"):
     offset = mean(signal)
     weights = [1.0]*n if window == "rectangular" else [.5-.5*math.cos(2*math.pi*i/(n-1)) for i in range(n)]
     centered = [(x - offset)*w for x,w in zip(signal,weights)]
-    re = sum(x * math.cos(2 * math.pi * frequency * i / fs) for i, x in enumerate(centered))
-    im = sum(x * math.sin(2 * math.pi * frequency * i / fs) for i, x in enumerate(centered))
-    power = 2 * (re * re + im * im) / (fs * sum(w*w for w in weights))
+    phase_step = 2 * math.pi * (frequency / fs)
+    re = sum(x * math.cos(phase_step * i) for i, x in enumerate(centered))
+    im = sum(x * math.sin(phase_step * i) for i, x in enumerate(centered))
+    # Normalize before squaring; neither the squared DFT nor fs*window energy
+    # needs to be representable when their final ratio is finite.
+    amplitude = math.hypot(re,im) / math.sqrt(fs) / math.sqrt(sum(w*w for w in weights))
+    power = 2 * amplitude * amplitude
     if not math.isfinite(power):
         raise ValueError("spectral power exceeds finite numerical range")
     return power

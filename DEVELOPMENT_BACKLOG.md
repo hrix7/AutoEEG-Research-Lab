@@ -88,3 +88,13 @@ Stratified paired spectra. Separate amplitude/noise strata within each family/wi
 
 1. Review conditional strata and failure patterns before changing methods; avoid selecting favorable scenarios.
 2. Review exact public-data release/terms/checksums/participant mapping before integration.
+
+
+## Completed — 2026-11-30
+
+Avoid intermediate spectral overflow. Normalize DFT magnitude before squaring, divide square-root sampling/window factors separately, and compute phase from frequency/fs first. Large representable periodograms no longer fail or become zero solely from intermediate products; genuinely nonfinite output still fails.
+
+## Current ordered next work
+
+1. Review numerical-domain and residual/model-mismatch limits before expanding scenarios.
+2. Review exact public release/terms/checksums and participant mapping before real-data ingestion.
