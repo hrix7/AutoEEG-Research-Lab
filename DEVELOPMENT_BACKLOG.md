@@ -98,3 +98,13 @@ Avoid intermediate spectral overflow. Normalize DFT magnitude before squaring, d
 
 1. Review numerical-domain and residual/model-mismatch limits before expanding scenarios.
 2. Review exact public release/terms/checksums and participant mapping before real-data ingestion.
+
+
+## Completed — 2026-12-01
+
+Overlapping Hann/Welch comparison. Accepted epochs now also use averaged one-second Hann periodograms with floor(fs/2) overlap on fixed 1–40 Hz evaluation grid. Demean each segment; explicit helper segment/tail accounting, null zero-power summaries; no window selection or primary rejection changes.
+
+## Next ordered work
+
+1. Review these fixed comparisons and model assumptions before expanding methods.
+2. Review exact public release/terms/checksums and participant mapping before real-data integration.

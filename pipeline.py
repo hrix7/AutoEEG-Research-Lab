@@ -47,6 +47,20 @@ def spectral_power(signal, fs, frequency, window="rectangular"):
         raise ValueError("spectral power exceeds finite numerical range")
     return power
 
+def welch_summary(signal,fs):
+    if type(fs) is not int or fs<82 or len(signal)<fs or any(not math.isfinite(v) for v in signal):
+        raise ValueError('finite signal with at least one second at integer fs>=82 required')
+    overlap=fs//2;starts=list(range(0,len(signal)-fs+1,fs-overlap))
+    powers={f:mean([spectral_power(signal[i:i+fs],fs,f,'hann') for i in starts]) for f in range(1,41)}
+    total=sum(powers.values())
+    if not math.isfinite(total):raise ValueError('finite Welch grid total required')
+    covered=starts[-1]+fs
+    return dict(segments=len(starts),segment_samples=fs,overlap_samples=overlap,covered_samples=covered,discarded_tail_samples=len(signal)-covered,
+                peak_hz=max(powers,key=powers.get) if total else None,
+                alpha_fraction=sum(powers[f] for f in range(8,13))/total if total else None,
+                method='Average independently demeaned one-second Hann periodograms with floor(fs/2) overlap; evaluate fixed 1–40 Hz grid only. Alpha fraction uses this grid, not total Nyquist power. Discarded tail explicit; no fitted window or clinical interpretation.')
+
+
 def signal_epoch(rng, fs, seconds, alpha, noise, artifact):
     xs = [alpha * math.sin(2 * math.pi * 10 * i / fs)
           + 4 * math.sin(2 * math.pi * 20 * i / fs)
@@ -171,6 +185,7 @@ def run(config):
     for noise in config['noise_levels']:
         accepted, peaks, ratios, rejected, tp, injected = 0, [], [], 0, 0, 0
         hann_peaks, hann_ratios, amplitude_records = [], [], []
+        welch_peaks,welch_ratios=[],[]
         for epoch in range(config['epochs_per_noise']):
             artifact = epoch % 4 == 0
             injected += int(artifact)
@@ -181,6 +196,8 @@ def run(config):
             rejected += reject
             tp += reject and artifact
             if not reject:
+                welch=welch_summary(xs,config['fs_hz'])
+                if welch['peak_hz'] is not None:welch_peaks.append(welch['peak_hz']);welch_ratios.append(welch['alpha_fraction'])
                 powers = {f: spectral_power(xs, config['fs_hz'], f) for f in range(1, 41)}
                 for window,peak_values,ratio_values in [('rectangular',peaks,ratios),('hann',hann_peaks,hann_ratios)]:
                     spectrum = powers if window=='rectangular' else {f:spectral_power(xs,config['fs_hz'],f,window) for f in range(1,41)}
@@ -196,6 +213,8 @@ def run(config):
                             artifact_true_negatives=config['epochs_per_noise']-injected-(rejected-tp),
                             rejection_tradeoffs=rejection_tradeoffs(amplitude_records),
                             spectral_epochs=len(peaks),
+                            welch_spectral_epochs=len(welch_peaks),welch_mean_peak_hz=mean(welch_peaks) if welch_peaks else None,welch_mean_alpha_fraction=mean(welch_ratios) if welch_ratios else None,
+                            welch_method='Accepted epochs only; one-second Hann segments with floor(fs/2) overlap, fixed 1–40 Hz grid, no window tuning. Undefined spectral fractions remain null.',
                             hann_mean_peak_hz=mean(hann_peaks) if hann_peaks else None,
                             hann_mean_alpha_fraction=mean(hann_ratios) if hann_ratios else None,
                             mean_peak_hz=mean(peaks) if peaks else None,

@@ -14,3 +14,6 @@ November 29 extension: Separate amplitude/noise strata within each family/window
 
 
 November 30 numerical correction: Normalize DFT magnitude before squaring, divide square-root sampling/window factors separately, and compute phase from frequency/fs first. Large representable periodograms no longer fail or become zero solely from intermediate products; genuinely nonfinite output still fails. Generator inputs, primary data and predeclared seeds remain unchanged.
+
+
+December 1 method extension: Accepted epochs now also use averaged one-second Hann periodograms with floor(fs/2) overlap on fixed 1–40 Hz evaluation grid. Demean each segment; explicit helper segment/tail accounting, null zero-power summaries; no window selection or primary rejection changes. Primary generated inputs and source seeds unchanged.

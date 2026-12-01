@@ -101,3 +101,10 @@ Pre-push evidence: 37 full-suite tests passed, pipeline generation and independe
 Normalize DFT magnitude before squaring, divide square-root sampling/window factors separately, and compute phase from frequency/fs first. Large representable periodograms no longer fail or become zero solely from intermediate products; genuinely nonfinite output still fails. Independent analytic/boundary tests added. Full-suite and artifact validation recorded before publication.
 
 Pre-push validation: 39 full tests passed; pipeline generation and independent --verify passed; git diff --check passed. Primary generated data bytes unchanged.
+
+
+## 2026-12-01 — Overlapping Hann/Welch comparison
+
+Accepted epochs now also use averaged one-second Hann periodograms with floor(fs/2) overlap on fixed 1–40 Hz evaluation grid. Demean each segment; explicit helper segment/tail accounting, null zero-power summaries; no window selection or primary rejection changes. Independent analytic/oracle and boundary tests added. Full-suite/artifact evidence recorded before publication.
+
+Pre-push evidence: 41 full-suite tests passed, pipeline generation and independent --verify passed, git diff --check passed. Primary generated input bytes unchanged.
