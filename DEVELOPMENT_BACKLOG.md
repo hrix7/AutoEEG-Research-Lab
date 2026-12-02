@@ -108,3 +108,9 @@ Overlapping Hann/Welch comparison. Accepted epochs now also use averaged one-sec
 
 1. Review these fixed comparisons and model assumptions before expanding methods.
 2. Review exact public release/terms/checksums and participant mapping before real-data integration.
+
+## 2026-12-02
+
+Spectral inputs reject boolean and nonnumeric values explicitly instead of coercion or incidental TypeError.
+
+Next: retain predeclared comparisons; verify public release provenance before data integration.

@@ -28,6 +28,9 @@ def mean(xs):
 
 def spectral_power(signal, fs, frequency, window="rectangular"):
     # One-sided periodogram at an integer DFT bin; units amplitude squared / Hz.
+    numeric=lambda v:not isinstance(v,bool) and isinstance(v,(int,float)) and math.isfinite(v)
+    if not numeric(fs) or not numeric(frequency) or any(not numeric(v) for v in signal):
+        raise ValueError("finite numeric sampling, frequency and signal values required")
     n = len(signal)
     if n < 3 or not math.isfinite(fs) or fs <= 0 or not 0 < frequency < fs/2 or any(not math.isfinite(x) for x in signal):
         raise ValueError("finite signal of at least three samples and an interior positive frequency required")

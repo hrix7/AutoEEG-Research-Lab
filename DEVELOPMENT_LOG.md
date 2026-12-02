@@ -108,3 +108,11 @@ Pre-push validation: 39 full tests passed; pipeline generation and independent -
 Accepted epochs now also use averaged one-second Hann periodograms with floor(fs/2) overlap on fixed 1–40 Hz evaluation grid. Demean each segment; explicit helper segment/tail accounting, null zero-power summaries; no window selection or primary rejection changes. Independent analytic/oracle and boundary tests added. Full-suite/artifact evidence recorded before publication.
 
 Pre-push evidence: 41 full-suite tests passed, pipeline generation and independent --verify passed, git diff --check passed. Primary generated input bytes unchanged.
+
+## 2026-12-02
+
+Spectral inputs reject boolean and nonnumeric values explicitly instead of coercion or incidental TypeError.
+
+Next: retain predeclared comparisons; verify public release provenance before data integration.
+
+Validation: 42 full-suite tests passed before publication; pipeline generation and independent --verify passed. Scoped diff and whitespace checks passed. Workflows unchanged; existing workflow policy tests passed. No real patient data, holdout tuning or clinical claims.
