@@ -54,15 +54,23 @@ def welch_summary(signal,fs):
     if type(fs) is not int or fs<82 or len(signal)<fs or any(not math.isfinite(v) for v in signal):
         raise ValueError('finite signal with at least one second at integer fs>=82 required')
     overlap=fs//2;starts=list(range(0,len(signal)-fs+1,fs-overlap))
-    powers={f:mean([spectral_power(signal[i:i+fs],fs,f,'hann') for i in starts]) for f in range(1,41)}
+    segment_powers=[{f:spectral_power(signal[i:i+fs],fs,f,'hann') for f in range(1,41)} for i in starts]
+    segment_peaks=[max(row,key=row.get) if sum(row.values()) else None for row in segment_powers]
+    powers={f:mean([row[f] for row in segment_powers]) for f in range(1,41)}
     total=sum(powers.values())
     if not math.isfinite(total):raise ValueError('finite Welch grid total required')
     covered=starts[-1]+fs
-    return dict(segments=len(starts),segment_samples=fs,overlap_samples=overlap,covered_samples=covered,discarded_tail_samples=len(signal)-covered,
+    return dict(segment_peak_hz=segment_peaks,segment_starts_samples=starts,segments=len(starts),segment_samples=fs,overlap_samples=overlap,covered_samples=covered,discarded_tail_samples=len(signal)-covered,
                 peak_hz=max(powers,key=powers.get) if total else None,
                 alpha_fraction=sum(powers[f] for f in range(8,13))/total if total else None,
                 method='Average independently demeaned one-second Hann periodograms with floor(fs/2) overlap; evaluate fixed 1–40 Hz grid only. Alpha fraction uses this grid, not total Nyquist power. Discarded tail explicit; no fitted window or clinical interpretation.')
 
+
+
+def welch_transition_probe(fs):
+    if type(fs) is not int or fs<82:raise ValueError('integer fs>=82 required')
+    signal=[math.sin(2*math.pi*(10 if i<fs else 20)*i/fs) for i in range(2*fs)]
+    return dict(summary=welch_summary(signal,fs),generator='Original noiseless two-second unit-amplitude signal: 10 Hz in first second, 20 Hz in second. Overlapping segment peaks are dependent diagnostics, not independent replicates or a change-point detector.')
 
 def signal_epoch(rng, fs, seconds, alpha, noise, artifact):
     xs = [alpha * math.sin(2 * math.pi * 10 * i / fs)
@@ -222,7 +230,7 @@ def run(config):
                             hann_mean_alpha_fraction=mean(hann_ratios) if hann_ratios else None,
                             mean_peak_hz=mean(peaks) if peaks else None,
                             mean_alpha_fraction=mean(ratios) if ratios else None))
-    return rows, {'artifact_noise_probe':artifact_noise_probe(config), 'artifact_family_probe':artifact_family_probe(config), 'conditions': results, 'off_bin_probe':off_bin_probe(config['fs_hz'],config['seconds']), 'interpretation': 'Spectral recovery on generated sinusoids only; no disease labels or patient data.'}
+    return rows, {'welch_transition_probe':welch_transition_probe(config['fs_hz']), 'artifact_noise_probe':artifact_noise_probe(config), 'artifact_family_probe':artifact_family_probe(config), 'conditions': results, 'off_bin_probe':off_bin_probe(config['fs_hz'],config['seconds']), 'interpretation': 'Spectral recovery on generated sinusoids only; no disease labels or patient data.'}
 
 def experiment():
     config = json.loads((ROOT / 'config.json').read_text())

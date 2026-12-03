@@ -26,7 +26,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "injected_amplitude_uV": 30,
         "peak_to_peak_uV": 63.37324022483098,
         "rejected": false,
-        "signal_sha256": "7e8ba6c44f6d4bb14011d1eefadc0f7b7cd47db00f74b9a5439395be745cb95f",
+        "signal_sha256": "146efbc091cd71bbaf1fa56acd76a89f8f9e4926f641e7cccc136d554adeee2e",
         "start_sample": 64
       },
       {
@@ -47,13 +47,13 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "injected_amplitude_uV": 100,
         "peak_to_peak_uV": 133.37324022483097,
         "rejected": false,
-        "signal_sha256": "0cfee9827c01cfbadaacebe144dc05e005f4abfaab83691631dda2f6b45bb5cd",
+        "signal_sha256": "cf343c424949a8920619db2e3de4eedbf55a8d65541c55738926154b1e8b0907",
         "start_sample": 64
       },
       {
         "diagnostic_spectra": [
           {
-            "alpha_fraction": 0.09392531074906696,
+            "alpha_fraction": 0.09392531074906697,
             "peak_hz": 1,
             "window": "rectangular"
           },
@@ -68,7 +68,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "injected_amplitude_uV": 250,
         "peak_to_peak_uV": 283.37324022483097,
         "rejected": true,
-        "signal_sha256": "7ca540fdfaf943e2b97489c4a335caee02dcdf20320b1500d6472767e863f8f9",
+        "signal_sha256": "f89ec2200d2494d2fcdd63ec7f871998d8bb7af01901a52abca3ceaeed02c562",
         "start_sample": 64
       },
       {
@@ -79,7 +79,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
             "window": "rectangular"
           },
           {
-            "alpha_fraction": 0.7232189817190063,
+            "alpha_fraction": 0.7232189817190062,
             "peak_hz": 10,
             "window": "hann"
           }
@@ -89,7 +89,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "injected_amplitude_uV": 30,
         "peak_to_peak_uV": 62.95309673289945,
         "rejected": false,
-        "signal_sha256": "bfb4649fb17ba019e7660e01adff6100fc79b152984e7c8ea1e0a3839e2caf72",
+        "signal_sha256": "e4fcfd0dde9a5596af689f323b9eca8d888b7c06ae5a2772f248cf5ef4f96efc",
         "start_sample": 64
       },
       {
@@ -100,7 +100,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
             "window": "rectangular"
           },
           {
-            "alpha_fraction": 0.21471317461374623,
+            "alpha_fraction": 0.21471317461374628,
             "peak_hz": 1,
             "window": "hann"
           }
@@ -110,7 +110,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "injected_amplitude_uV": 100,
         "peak_to_peak_uV": 132.2805815470125,
         "rejected": false,
-        "signal_sha256": "45dae42f09717582d464d4841e724c7fa8d3d8166567d1dc85439072637f4e8c",
+        "signal_sha256": "32bb90d134dafb0716e04e15d2bc297616112de40f4322e7175c7a38f1bf3a43",
         "start_sample": 64
       },
       {
@@ -121,7 +121,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
             "window": "rectangular"
           },
           {
-            "alpha_fraction": 0.039499368801814934,
+            "alpha_fraction": 0.03949936880181495,
             "peak_hz": 1,
             "window": "hann"
           }
@@ -131,7 +131,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "injected_amplitude_uV": 250,
         "peak_to_peak_uV": 281.6866201124155,
         "rejected": true,
-        "signal_sha256": "cf116e144ab4fe4a29a6651406ab713ecfdff4a8ddc327b257ca8587919674b7",
+        "signal_sha256": "a11b519b0a58df317b32d737bc9ec88fa2fca310b515d8cb525ee43516e2edfc",
         "start_sample": 64
       },
       {
@@ -142,7 +142,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
             "window": "rectangular"
           },
           {
-            "alpha_fraction": 0.7973260313595157,
+            "alpha_fraction": 0.7973260313595156,
             "peak_hz": 10,
             "window": "hann"
           }
@@ -152,13 +152,13 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "injected_amplitude_uV": 30,
         "peak_to_peak_uV": 72.55885636114562,
         "rejected": false,
-        "signal_sha256": "6a6cb299e5f13a28c222540bacde0c575530492094c548ad141615945019ce2d",
+        "signal_sha256": "add873c6742ed89f9f83064f4220e1e4bd20e237cec15a8e9d675f65fb911b0d",
         "start_sample": 64
       },
       {
         "diagnostic_spectra": [
           {
-            "alpha_fraction": 0.4733264206625342,
+            "alpha_fraction": 0.47332642066253433,
             "peak_hz": 10,
             "window": "rectangular"
           },
@@ -173,13 +173,13 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "injected_amplitude_uV": 100,
         "peak_to_peak_uV": 193.8014373208415,
         "rejected": true,
-        "signal_sha256": "4aa22459f510993479d382b877b6585fccd1913aa7abbe3ebfa3aa4e81c796a3",
+        "signal_sha256": "583fe36f3f8fb83aa07b7394953285952b70383ca3af80e5fedbc8e57ef06d8d",
         "start_sample": 64
       },
       {
         "diagnostic_spectra": [
           {
-            "alpha_fraction": 0.13191030996663075,
+            "alpha_fraction": 0.1319103099666308,
             "peak_hz": 30,
             "window": "rectangular"
           },
@@ -194,7 +194,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "injected_amplitude_uV": 250,
         "peak_to_peak_uV": 482.893162469854,
         "rejected": true,
-        "signal_sha256": "3f21ecba9f2b6f77f06b0c4dbf8b37f4b7f27e05be354404262aa6c0d92fa286",
+        "signal_sha256": "b5b200d9053e401a4287e1118b59593544c97d391ae19a4b627136aec9d87a18",
         "start_sample": 64
       }
     ],
@@ -232,7 +232,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "clean_rejected": false,
         "diagnostic_spectra": [
           {
-            "alpha_fraction": 0.7097367289247111,
+            "alpha_fraction": 0.709736728924711,
             "peak_hz": 10,
             "window": "rectangular"
           },
@@ -246,7 +246,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 2,
         "rejected": false,
         "seed": 6729,
-        "signal_sha256": "736066c592535213b1d77c1df0dd7ca13813ba255a9a8709943f75c44c763cf3"
+        "signal_sha256": "382a8d886d513e55f0cd509f63a32717f4b2316f8af15ce8a84b56a04a6c4a8e"
       },
       {
         "amplitude_uV": 100,
@@ -279,7 +279,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 2,
         "rejected": false,
         "seed": 6729,
-        "signal_sha256": "b91102cd20cf6cd83c726b07aedaa16a34b74f764dfd0aa604345329149711e5"
+        "signal_sha256": "f14cc6f218a446d25b21bedb670259e142db9b40fa552c987c81fe677a9ff8ca"
       },
       {
         "amplitude_uV": 250,
@@ -298,7 +298,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "clean_rejected": false,
         "diagnostic_spectra": [
           {
-            "alpha_fraction": 0.09383582634185214,
+            "alpha_fraction": 0.09383582634185213,
             "peak_hz": 1,
             "window": "rectangular"
           },
@@ -312,7 +312,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 2,
         "rejected": true,
         "seed": 6729,
-        "signal_sha256": "1d23810ce22c9f1e59dfb1d9c5b7e5434094e7dd70d9ad2a31ebfb3e8609597b"
+        "signal_sha256": "f196f68480683ba44337e0daa10ff42bd08bf70093e75ea47e258094bd7f113b"
       },
       {
         "amplitude_uV": 30,
@@ -345,7 +345,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 2,
         "rejected": false,
         "seed": 6729,
-        "signal_sha256": "274d10e063350d2b2bdf49948ed377c4410b7817b4f74116adad08a93339394f"
+        "signal_sha256": "0d0d58195fcf037c493b0e1ad2de1712dfbe57b6bcb9256cc5eac347b879ed77"
       },
       {
         "amplitude_uV": 100,
@@ -364,12 +364,12 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "clean_rejected": false,
         "diagnostic_spectra": [
           {
-            "alpha_fraction": 0.34065651818765663,
+            "alpha_fraction": 0.34065651818765685,
             "peak_hz": 10,
             "window": "rectangular"
           },
           {
-            "alpha_fraction": 0.20734490653168958,
+            "alpha_fraction": 0.2073449065316896,
             "peak_hz": 1,
             "window": "hann"
           }
@@ -378,7 +378,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 2,
         "rejected": false,
         "seed": 6729,
-        "signal_sha256": "82116ebf4b12c8695151083965df136427c0a75844bbeaecb16b6a5d6b221bfc"
+        "signal_sha256": "d2523809fbc916407677c35003f60bfa921aab6d7ac585b6a87d13f711ad67d7"
       },
       {
         "amplitude_uV": 250,
@@ -402,7 +402,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
             "window": "rectangular"
           },
           {
-            "alpha_fraction": 0.03849069412840763,
+            "alpha_fraction": 0.03849069412840761,
             "peak_hz": 1,
             "window": "hann"
           }
@@ -411,7 +411,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 2,
         "rejected": true,
         "seed": 6729,
-        "signal_sha256": "8903a15acce7f7b6acc59fb516cee40b5a07c62edc5a3bf31e71330ddb2c23f2"
+        "signal_sha256": "01ca870b3b0203e39addebedf6ca69fb6fb4df4e0137c5a17951d3ce6e9cfea5"
       },
       {
         "amplitude_uV": 30,
@@ -435,7 +435,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
             "window": "rectangular"
           },
           {
-            "alpha_fraction": 0.7902553052017794,
+            "alpha_fraction": 0.7902553052017793,
             "peak_hz": 10,
             "window": "hann"
           }
@@ -444,7 +444,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 2,
         "rejected": false,
         "seed": 6729,
-        "signal_sha256": "45377d4eca1ead50875a6c017c1705b40f020c324f06682a245ec3158bad05a2"
+        "signal_sha256": "2f68580f21844e5fc0d202e164856017f4c9826ef20f7910fa58be076ecfe55a"
       },
       {
         "amplitude_uV": 100,
@@ -463,12 +463,12 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "clean_rejected": false,
         "diagnostic_spectra": [
           {
-            "alpha_fraction": 0.4738489508599131,
+            "alpha_fraction": 0.473848950859913,
             "peak_hz": 10,
             "window": "rectangular"
           },
           {
-            "alpha_fraction": 0.3218208744074872,
+            "alpha_fraction": 0.3218208744074873,
             "peak_hz": 10,
             "window": "hann"
           }
@@ -477,7 +477,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 2,
         "rejected": true,
         "seed": 6729,
-        "signal_sha256": "1af30dc044b2c330aee7fd1c599f3cf26e444aeae5455ad625dbdd6092fbb24f"
+        "signal_sha256": "c761988bb2e6e40b7ab379037488aac9faa9bdd3a179e130e2838fd358f1f4a3"
       },
       {
         "amplitude_uV": 250,
@@ -510,7 +510,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 2,
         "rejected": true,
         "seed": 6729,
-        "signal_sha256": "ab4676474b89eb88b2811fffc14f6d94ae262bb05d40631fde024f91d446e86d"
+        "signal_sha256": "bf0d5c763762810adaa7fea3c78f93324d1073f92c4bd7322b6bdc332088c69b"
       },
       {
         "amplitude_uV": 30,
@@ -534,7 +534,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
             "window": "rectangular"
           },
           {
-            "alpha_fraction": 0.4990988163643566,
+            "alpha_fraction": 0.4990988163643567,
             "peak_hz": 10,
             "window": "hann"
           }
@@ -543,7 +543,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 8,
         "rejected": false,
         "seed": 6729,
-        "signal_sha256": "d291ec431136d51a60c6ca2b71e681770316ba1a09f04b7872e67aaef4b4b427"
+        "signal_sha256": "cc39e448fce912ae4c78b6f0bf6e9f6f77233a75169518be16475686e98ff159"
       },
       {
         "amplitude_uV": 100,
@@ -576,7 +576,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 8,
         "rejected": true,
         "seed": 6729,
-        "signal_sha256": "f7edb010fd4412869cadedd54ef792999070ec6b059e4aed3e294c50992b918b"
+        "signal_sha256": "d67a58ac03be939891bb5fbf86d0d8f079d282305c8a2f50a638a4525e73b974"
       },
       {
         "amplitude_uV": 250,
@@ -595,12 +595,12 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "clean_rejected": false,
         "diagnostic_spectra": [
           {
-            "alpha_fraction": 0.09344125193882245,
+            "alpha_fraction": 0.09344125193882244,
             "peak_hz": 1,
             "window": "rectangular"
           },
           {
-            "alpha_fraction": 0.06639440374596478,
+            "alpha_fraction": 0.06639440374596481,
             "peak_hz": 1,
             "window": "hann"
           }
@@ -609,7 +609,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 8,
         "rejected": true,
         "seed": 6729,
-        "signal_sha256": "955820224572b611e5adbd65428b0a25340a14fd2390361a05f6be4a7cafcee0"
+        "signal_sha256": "964a880001740eded6a9ef91aadbdf626f250187b6dc37e00fdc568b64012098"
       },
       {
         "amplitude_uV": 30,
@@ -628,7 +628,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "clean_rejected": false,
         "diagnostic_spectra": [
           {
-            "alpha_fraction": 0.6972637944119517,
+            "alpha_fraction": 0.6972637944119519,
             "peak_hz": 10,
             "window": "rectangular"
           },
@@ -642,7 +642,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 8,
         "rejected": false,
         "seed": 6729,
-        "signal_sha256": "02b0eff51eb8ca0888a13e1287b347089a73bb15858d74583d6780efc8f207e8"
+        "signal_sha256": "a69a0f98e1999db75bbdc49e645f1bb9cbbe6e95aa930681d32a56b8062df1c1"
       },
       {
         "amplitude_uV": 100,
@@ -675,7 +675,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 8,
         "rejected": true,
         "seed": 6729,
-        "signal_sha256": "2b48c5bb366261766c30fb13003c126c688907dfc055fb364f790e2225aa4cbd"
+        "signal_sha256": "6d1f801ac19d235d3338fa0bbd3c30a479e87c538f0e296a16e2dc41d51bd577"
       },
       {
         "amplitude_uV": 250,
@@ -708,7 +708,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 8,
         "rejected": true,
         "seed": 6729,
-        "signal_sha256": "37b43a06fb680e4c9c1538da0bd3392d644094f1d369ff0807bdd08b695d60ec"
+        "signal_sha256": "15ff238c13c8c9d59c87b55386c6eb200ca7cd11893eb9a7753b129d145e74ac"
       },
       {
         "amplitude_uV": 30,
@@ -741,7 +741,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 8,
         "rejected": false,
         "seed": 6729,
-        "signal_sha256": "3983bae2a540b2d979c904ea8934cdfb166f02e7ad29184865556087f57a77f6"
+        "signal_sha256": "89345bb6de5a5ffc2fbf81c27df1bc846e957ced844d41fee6ad874dbceb8e6f"
       },
       {
         "amplitude_uV": 100,
@@ -765,7 +765,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
             "window": "rectangular"
           },
           {
-            "alpha_fraction": 0.3072870344855935,
+            "alpha_fraction": 0.3072870344855936,
             "peak_hz": 10,
             "window": "hann"
           }
@@ -774,7 +774,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 8,
         "rejected": true,
         "seed": 6729,
-        "signal_sha256": "73ed082056b47f7db18fa3de359fa07199ed206fc92e4d96c09ac60a38408da0"
+        "signal_sha256": "a0149a1189f39ec82e25525ed2e96526999e892ef727668ecbb1ba2afbf05b83"
       },
       {
         "amplitude_uV": 250,
@@ -798,7 +798,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
             "window": "rectangular"
           },
           {
-            "alpha_fraction": 0.0709963895024373,
+            "alpha_fraction": 0.07099638950243731,
             "peak_hz": 30,
             "window": "hann"
           }
@@ -807,7 +807,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 8,
         "rejected": true,
         "seed": 6729,
-        "signal_sha256": "606b0c0248f052634b099f845ef013af39da1e9799c9d859b9d0149cae1c4719"
+        "signal_sha256": "0cb0c71d15db6d6b680e01a4f2a9f6754b0bdd010e2812a278132c47d38ec166"
       },
       {
         "amplitude_uV": 30,
@@ -818,7 +818,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
             "window": "rectangular"
           },
           {
-            "alpha_fraction": 0.4924898279295362,
+            "alpha_fraction": 0.4924898279295361,
             "peak_hz": 10,
             "window": "hann"
           }
@@ -840,7 +840,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 16,
         "rejected": false,
         "seed": 6729,
-        "signal_sha256": "b957c6097cf377ce730352ec2bb16063c0079745e1934cef6701f6f082a25a70"
+        "signal_sha256": "1819f54cb4e50f9bd9e04ab9317adb3f694d1c78bb147b4c2ee982eefbb15b04"
       },
       {
         "amplitude_uV": 100,
@@ -851,7 +851,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
             "window": "rectangular"
           },
           {
-            "alpha_fraction": 0.4924898279295362,
+            "alpha_fraction": 0.4924898279295361,
             "peak_hz": 10,
             "window": "hann"
           }
@@ -859,12 +859,12 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "clean_rejected": false,
         "diagnostic_spectra": [
           {
-            "alpha_fraction": 0.23516143253957422,
+            "alpha_fraction": 0.23516143253957425,
             "peak_hz": 1,
             "window": "rectangular"
           },
           {
-            "alpha_fraction": 0.15111290412918188,
+            "alpha_fraction": 0.15111290412918196,
             "peak_hz": 1,
             "window": "hann"
           }
@@ -873,7 +873,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 16,
         "rejected": true,
         "seed": 6729,
-        "signal_sha256": "0214c048cc2813287821f1b74a62892c93ebe81f468fee26473f23f25ea3c7c4"
+        "signal_sha256": "eef07b9a921e41ec24cdf2bdd81db4788e8adb479d5983d070c238285d858f39"
       },
       {
         "amplitude_uV": 250,
@@ -884,7 +884,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
             "window": "rectangular"
           },
           {
-            "alpha_fraction": 0.4924898279295362,
+            "alpha_fraction": 0.4924898279295361,
             "peak_hz": 10,
             "window": "hann"
           }
@@ -906,7 +906,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 16,
         "rejected": true,
         "seed": 6729,
-        "signal_sha256": "8f7ee5f6d2d08adddec5b1c22b545426701dcebe3d4a1ec769dfba353470ba8c"
+        "signal_sha256": "d2a60777e772daf1125728af9ef10684bcbf87cf21991a78d1d5990e41e34b6d"
       },
       {
         "amplitude_uV": 30,
@@ -917,7 +917,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
             "window": "rectangular"
           },
           {
-            "alpha_fraction": 0.4924898279295362,
+            "alpha_fraction": 0.4924898279295361,
             "peak_hz": 10,
             "window": "hann"
           }
@@ -939,7 +939,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 16,
         "rejected": false,
         "seed": 6729,
-        "signal_sha256": "674f43aa8f6360b5c23e9139d7b329d297480d15f234817f1d90dd87fc910d33"
+        "signal_sha256": "272a25dfb64e734b1f2e2ee9d554bf56bdbccc4855d0c6ae7248760774fef40a"
       },
       {
         "amplitude_uV": 100,
@@ -950,7 +950,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
             "window": "rectangular"
           },
           {
-            "alpha_fraction": 0.4924898279295362,
+            "alpha_fraction": 0.4924898279295361,
             "peak_hz": 10,
             "window": "hann"
           }
@@ -958,12 +958,12 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "clean_rejected": false,
         "diagnostic_spectra": [
           {
-            "alpha_fraction": 0.2670370852939584,
+            "alpha_fraction": 0.26703708529395853,
             "peak_hz": 1,
             "window": "rectangular"
           },
           {
-            "alpha_fraction": 0.1517895997139815,
+            "alpha_fraction": 0.15178959971398154,
             "peak_hz": 1,
             "window": "hann"
           }
@@ -972,7 +972,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 16,
         "rejected": true,
         "seed": 6729,
-        "signal_sha256": "893090909cc315ef36d183ea885dd7ac897314f91f471b545e6e61e0b07d0734"
+        "signal_sha256": "d87272502986ce3b2e98e52cd19f88cfcd81d3609c3f54f64239cf6314ebd46d"
       },
       {
         "amplitude_uV": 250,
@@ -983,7 +983,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
             "window": "rectangular"
           },
           {
-            "alpha_fraction": 0.4924898279295362,
+            "alpha_fraction": 0.4924898279295361,
             "peak_hz": 10,
             "window": "hann"
           }
@@ -991,7 +991,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "clean_rejected": false,
         "diagnostic_spectra": [
           {
-            "alpha_fraction": 0.07015311007702373,
+            "alpha_fraction": 0.07015311007702374,
             "peak_hz": 1,
             "window": "rectangular"
           },
@@ -1005,7 +1005,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 16,
         "rejected": true,
         "seed": 6729,
-        "signal_sha256": "a359f9c0e2687144881e8b07bdbfd4ce5b15a1d09d9beba319f57a4c45be8edc"
+        "signal_sha256": "81b00228c443a599d18986a1ec4c9d87d686f219a9347f98ab3d0aba51186a57"
       },
       {
         "amplitude_uV": 30,
@@ -1016,7 +1016,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
             "window": "rectangular"
           },
           {
-            "alpha_fraction": 0.4924898279295362,
+            "alpha_fraction": 0.4924898279295361,
             "peak_hz": 10,
             "window": "hann"
           }
@@ -1029,7 +1029,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
             "window": "rectangular"
           },
           {
-            "alpha_fraction": 0.47515281717401936,
+            "alpha_fraction": 0.4751528171740194,
             "peak_hz": 10,
             "window": "hann"
           }
@@ -1038,7 +1038,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 16,
         "rejected": false,
         "seed": 6729,
-        "signal_sha256": "5fac3b4e9a15d3c7390e97b045cc9b16f8d89b21ea4367fd1c52b8419283c44d"
+        "signal_sha256": "b02643209a60e302f919eacbb95b46fa3285e9efa32ded1c9ba59874fa2e6379"
       },
       {
         "amplitude_uV": 100,
@@ -1049,7 +1049,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
             "window": "rectangular"
           },
           {
-            "alpha_fraction": 0.4924898279295362,
+            "alpha_fraction": 0.4924898279295361,
             "peak_hz": 10,
             "window": "hann"
           }
@@ -1057,12 +1057,12 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "clean_rejected": false,
         "diagnostic_spectra": [
           {
-            "alpha_fraction": 0.3940844472852368,
+            "alpha_fraction": 0.39408444728523706,
             "peak_hz": 10,
             "window": "rectangular"
           },
           {
-            "alpha_fraction": 0.26542519157782474,
+            "alpha_fraction": 0.2654251915778248,
             "peak_hz": 10,
             "window": "hann"
           }
@@ -1071,7 +1071,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 16,
         "rejected": true,
         "seed": 6729,
-        "signal_sha256": "2595e987b0bbf380b0493d7e19feac848d3473540ac2b099a56a881b0e5ae047"
+        "signal_sha256": "9bf0be1c2629baa718af963657edebc5ce6713b2775aee23b16844bd2df4d6d1"
       },
       {
         "amplitude_uV": 250,
@@ -1082,7 +1082,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
             "window": "rectangular"
           },
           {
-            "alpha_fraction": 0.4924898279295362,
+            "alpha_fraction": 0.4924898279295361,
             "peak_hz": 10,
             "window": "hann"
           }
@@ -1095,7 +1095,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
             "window": "rectangular"
           },
           {
-            "alpha_fraction": 0.06968125572588472,
+            "alpha_fraction": 0.06968125572588475,
             "peak_hz": 30,
             "window": "hann"
           }
@@ -1104,7 +1104,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 16,
         "rejected": true,
         "seed": 6729,
-        "signal_sha256": "a637a57aaee0909cee2264e5854c2c0c9c893dd6c29d381e212224f1f578d9df"
+        "signal_sha256": "ff1dba1f516d714ec3c88fa22197a90fcad0f9519eefdafc2d7541c691d904a5"
       },
       {
         "amplitude_uV": 30,
@@ -1123,7 +1123,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "clean_rejected": false,
         "diagnostic_spectra": [
           {
-            "alpha_fraction": 0.7103597473347436,
+            "alpha_fraction": 0.7103597473347437,
             "peak_hz": 10,
             "window": "rectangular"
           },
@@ -1137,7 +1137,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 2,
         "rejected": false,
         "seed": 6730,
-        "signal_sha256": "fe8765c056f6d133c14f3648049c236eab4446d93bd0089e066d54cb7e8d8c56"
+        "signal_sha256": "0feee8be287c9997f57da42f87a39484a610f83e04455a62428e7ee941c44f71"
       },
       {
         "amplitude_uV": 100,
@@ -1170,7 +1170,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 2,
         "rejected": false,
         "seed": 6730,
-        "signal_sha256": "a9401b96f758641c7973ddf7a18802392981c9c2bccfbaccfb798519470b18f3"
+        "signal_sha256": "9e5d15b0007b18128fa09f58f6d034f37521562d09ed485301572c71df5ab9ac"
       },
       {
         "amplitude_uV": 250,
@@ -1203,7 +1203,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 2,
         "rejected": true,
         "seed": 6730,
-        "signal_sha256": "84f450e66f76c4307ddda7eda7d6dee33285542d7d8f7a104a90a2c93219a3c9"
+        "signal_sha256": "ead006605add229e62ca3050ea60e5fdc642b56b7c8d7f34a9202e9133a5e530"
       },
       {
         "amplitude_uV": 30,
@@ -1236,7 +1236,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 2,
         "rejected": false,
         "seed": 6730,
-        "signal_sha256": "e4c45f1cf869f276cf4c937463132b2613064321ef1f3f8d7693698914c1f0a5"
+        "signal_sha256": "599ab78702f80416d0f2811e4c2a932f531fd5ffc2b1d9e72042a50bdebf70d2"
       },
       {
         "amplitude_uV": 100,
@@ -1255,12 +1255,12 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "clean_rejected": false,
         "diagnostic_spectra": [
           {
-            "alpha_fraction": 0.33726155268969493,
+            "alpha_fraction": 0.337261552689695,
             "peak_hz": 10,
             "window": "rectangular"
           },
           {
-            "alpha_fraction": 0.21095795812354914,
+            "alpha_fraction": 0.2109579581235491,
             "peak_hz": 1,
             "window": "hann"
           }
@@ -1269,7 +1269,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 2,
         "rejected": false,
         "seed": 6730,
-        "signal_sha256": "b0fb948c6e912099bccd228e0ffbb1141a3cd2b48f6ed62109c627c610d3816f"
+        "signal_sha256": "d9ec89875833f62f27f18d56c89b06372beec12f0b0072c382d7be168618022b"
       },
       {
         "amplitude_uV": 250,
@@ -1293,7 +1293,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
             "window": "rectangular"
           },
           {
-            "alpha_fraction": 0.03929562145978891,
+            "alpha_fraction": 0.0392956214597889,
             "peak_hz": 1,
             "window": "hann"
           }
@@ -1302,7 +1302,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 2,
         "rejected": true,
         "seed": 6730,
-        "signal_sha256": "3af83df502776c4c1cd375c1d7167d1e29b41031706cff93a2d5695f3701a0fc"
+        "signal_sha256": "652cbb6ac369b05480067d1c415deb1fb8e453fbde57765d874444f8d612e969"
       },
       {
         "amplitude_uV": 30,
@@ -1326,7 +1326,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
             "window": "rectangular"
           },
           {
-            "alpha_fraction": 0.7861614017445964,
+            "alpha_fraction": 0.7861614017445965,
             "peak_hz": 10,
             "window": "hann"
           }
@@ -1335,7 +1335,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 2,
         "rejected": false,
         "seed": 6730,
-        "signal_sha256": "4bdf36690cb8c8288f7a2f13d707909cb87598a0a4ee5978802a38b3802e70fc"
+        "signal_sha256": "ace87b549f93bdcdb4d2b1301e75bbd23ddd6f76bd190ae965b234ba8c0a6429"
       },
       {
         "amplitude_uV": 100,
@@ -1368,7 +1368,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 2,
         "rejected": true,
         "seed": 6730,
-        "signal_sha256": "6edee2e7245cdadc8cf6f2b7d1f0d085133f10ac5611ef8dff2a392affab67d4"
+        "signal_sha256": "12613df8d0827c2573837f410f5bc0e3c98830281c1cf5a2d28fb0af4ed62b5f"
       },
       {
         "amplitude_uV": 250,
@@ -1387,7 +1387,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "clean_rejected": false,
         "diagnostic_spectra": [
           {
-            "alpha_fraction": 0.1303693824636388,
+            "alpha_fraction": 0.13036938246363886,
             "peak_hz": 30,
             "window": "rectangular"
           },
@@ -1401,7 +1401,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 2,
         "rejected": true,
         "seed": 6730,
-        "signal_sha256": "b9fd7272bc2ac812d9f4af77de0253da5d5adfd635eea43c29ad20ae10c36465"
+        "signal_sha256": "1c503ef6dba81cfe267f5cc549589e16781b965ef5369c371e43c8e3c38f43be"
       },
       {
         "amplitude_uV": 30,
@@ -1425,7 +1425,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
             "window": "rectangular"
           },
           {
-            "alpha_fraction": 0.5368277774815515,
+            "alpha_fraction": 0.5368277774815516,
             "peak_hz": 10,
             "window": "hann"
           }
@@ -1434,7 +1434,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 8,
         "rejected": false,
         "seed": 6730,
-        "signal_sha256": "0011691680328d7c02d48176d7c5a204652f857cc10fc21d08bb840272146eb1"
+        "signal_sha256": "5f2041b737c65610d53a7d16ab0b6ce798185988124e2050ff6aab81672f3654"
       },
       {
         "amplitude_uV": 100,
@@ -1458,7 +1458,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
             "window": "rectangular"
           },
           {
-            "alpha_fraction": 0.17641113420569332,
+            "alpha_fraction": 0.1764111342056934,
             "peak_hz": 1,
             "window": "hann"
           }
@@ -1467,7 +1467,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 8,
         "rejected": true,
         "seed": 6730,
-        "signal_sha256": "2d31a0d0e8f749f2a8d7972ea73b9b75ed3166d8973f923fa37eb78756c3df43"
+        "signal_sha256": "9e329eb89bcf6a4dd70ac9f8d45000f44539aab8b78b5755423d603a1e5d548e"
       },
       {
         "amplitude_uV": 250,
@@ -1500,7 +1500,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 8,
         "rejected": true,
         "seed": 6730,
-        "signal_sha256": "c062011ca96847d6b341c9e316bdf0e7524b625a2f7e1d8ec311d2c932fbbe1f"
+        "signal_sha256": "af40fcf7cbb94f5dae1664323553068792253f349edce770326d03ae6932877c"
       },
       {
         "amplitude_uV": 30,
@@ -1533,7 +1533,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 8,
         "rejected": false,
         "seed": 6730,
-        "signal_sha256": "52403d45a3eaa93784dcd1243a91dbbb0a307e3a56e979bf5ac0bb77d5c97ab5"
+        "signal_sha256": "57c44ea55f7b03c76dda338663eb2dfee05969bf7052d4cd98f99b7de4f55e7c"
       },
       {
         "amplitude_uV": 100,
@@ -1552,12 +1552,12 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "clean_rejected": false,
         "diagnostic_spectra": [
           {
-            "alpha_fraction": 0.3004846407510827,
+            "alpha_fraction": 0.30048464075108283,
             "peak_hz": 10,
             "window": "rectangular"
           },
           {
-            "alpha_fraction": 0.1965450447845979,
+            "alpha_fraction": 0.19654504478459792,
             "peak_hz": 1,
             "window": "hann"
           }
@@ -1566,7 +1566,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 8,
         "rejected": true,
         "seed": 6730,
-        "signal_sha256": "484d6ef14632441c0b8389ef364809a639c4c5c24bd3ab3fff2bbaf1cdb3acbd"
+        "signal_sha256": "8079623083991e5da646166f13dfab669491790882b9f43c0a26bc43461b679b"
       },
       {
         "amplitude_uV": 250,
@@ -1590,7 +1590,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
             "window": "rectangular"
           },
           {
-            "alpha_fraction": 0.038858336978525865,
+            "alpha_fraction": 0.03885833697852588,
             "peak_hz": 1,
             "window": "hann"
           }
@@ -1599,7 +1599,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 8,
         "rejected": true,
         "seed": 6730,
-        "signal_sha256": "72d207b536d772abf455afbad454af7b5c9bf3a81ee4a2e31ecf4971115cc1bc"
+        "signal_sha256": "47292ee4b0e04c7273ff414fd368d749eb2b369f1dc7a4c36a0210b3e040cd3f"
       },
       {
         "amplitude_uV": 30,
@@ -1623,7 +1623,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
             "window": "rectangular"
           },
           {
-            "alpha_fraction": 0.6875157576373626,
+            "alpha_fraction": 0.6875157576373628,
             "peak_hz": 10,
             "window": "hann"
           }
@@ -1632,7 +1632,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 8,
         "rejected": false,
         "seed": 6730,
-        "signal_sha256": "c0f4c89dc72f193becc2fd96f83d8fa606c5b825df09c021ae18d101e9fbcb94"
+        "signal_sha256": "f277340f10c4ff40435c04a247892efc2741a378a9ac14ea726dfaca15fc01a0"
       },
       {
         "amplitude_uV": 100,
@@ -1665,7 +1665,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 8,
         "rejected": true,
         "seed": 6730,
-        "signal_sha256": "1f9c996776bcb147a39eb0bae4f84b8af66e29b4224a70a8148acdb620c004c3"
+        "signal_sha256": "0b05e0894c306ff5cffb98ca160248c838ef980ea5e91f1aab0b497de4ee3a66"
       },
       {
         "amplitude_uV": 250,
@@ -1689,7 +1689,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
             "window": "rectangular"
           },
           {
-            "alpha_fraction": 0.0730258319953948,
+            "alpha_fraction": 0.07302583199539478,
             "peak_hz": 30,
             "window": "hann"
           }
@@ -1698,13 +1698,13 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 8,
         "rejected": true,
         "seed": 6730,
-        "signal_sha256": "0a6bbb1f7a0f4ef92474bfb4899323c731ac736938cc7e397521fad1c7cb2761"
+        "signal_sha256": "b778866fbf3e353adc67a7ee258522d93bb79b35f64e91320dc26eec8b8a4c97"
       },
       {
         "amplitude_uV": 30,
         "clean_diagnostic_spectra": [
           {
-            "alpha_fraction": 0.596580003273155,
+            "alpha_fraction": 0.5965800032731549,
             "peak_hz": 10,
             "window": "rectangular"
           },
@@ -1717,12 +1717,12 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "clean_rejected": false,
         "diagnostic_spectra": [
           {
-            "alpha_fraction": 0.48960376616352347,
+            "alpha_fraction": 0.4896037661635235,
             "peak_hz": 10,
             "window": "rectangular"
           },
           {
-            "alpha_fraction": 0.4284495707679817,
+            "alpha_fraction": 0.42844957076798174,
             "peak_hz": 10,
             "window": "hann"
           }
@@ -1731,13 +1731,13 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 16,
         "rejected": false,
         "seed": 6730,
-        "signal_sha256": "caf6064d38f155a44d7a8120fd268eb9ed4ac61d37e68087cfd008e6f0065d11"
+        "signal_sha256": "23c231031e0d6af55f0d4db8deb6fe0fea041194910e26b577f3f87d295d4336"
       },
       {
         "amplitude_uV": 100,
         "clean_diagnostic_spectra": [
           {
-            "alpha_fraction": 0.596580003273155,
+            "alpha_fraction": 0.5965800032731549,
             "peak_hz": 10,
             "window": "rectangular"
           },
@@ -1755,7 +1755,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
             "window": "rectangular"
           },
           {
-            "alpha_fraction": 0.1675404126180472,
+            "alpha_fraction": 0.16754041261804722,
             "peak_hz": 1,
             "window": "hann"
           }
@@ -1764,13 +1764,13 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 16,
         "rejected": true,
         "seed": 6730,
-        "signal_sha256": "c166bcf8c8bef04991d01701af40709a6ab8034e805548a73f4ff3a15c006602"
+        "signal_sha256": "58d65ea276c8091b6e804be3769401c71985335277c6eaec4ae2a6ac277d6013"
       },
       {
         "amplitude_uV": 250,
         "clean_diagnostic_spectra": [
           {
-            "alpha_fraction": 0.596580003273155,
+            "alpha_fraction": 0.5965800032731549,
             "peak_hz": 10,
             "window": "rectangular"
           },
@@ -1788,7 +1788,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
             "window": "rectangular"
           },
           {
-            "alpha_fraction": 0.06756554798549683,
+            "alpha_fraction": 0.0675655479854968,
             "peak_hz": 1,
             "window": "hann"
           }
@@ -1797,13 +1797,13 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 16,
         "rejected": true,
         "seed": 6730,
-        "signal_sha256": "fbd3ea01e2af8318d6a3442a28f6955bfb774c254fdae7368aad616dd835e089"
+        "signal_sha256": "20cf6d008b8c4415934a60a2c77074d4d5608d2b3e096a2bef91d5b418864071"
       },
       {
         "amplitude_uV": 30,
         "clean_diagnostic_spectra": [
           {
-            "alpha_fraction": 0.596580003273155,
+            "alpha_fraction": 0.5965800032731549,
             "peak_hz": 10,
             "window": "rectangular"
           },
@@ -1821,7 +1821,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
             "window": "rectangular"
           },
           {
-            "alpha_fraction": 0.441651385619714,
+            "alpha_fraction": 0.4416513856197141,
             "peak_hz": 10,
             "window": "hann"
           }
@@ -1830,13 +1830,13 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 16,
         "rejected": false,
         "seed": 6730,
-        "signal_sha256": "deca279f054dbd234af4e5607c0437272129298a95f0c6c9fadc499afac9a8b2"
+        "signal_sha256": "32f2e65d93a25812f563a88c3abf1c9069c7cf21862f0820af3bbcd2390e9369"
       },
       {
         "amplitude_uV": 100,
         "clean_diagnostic_spectra": [
           {
-            "alpha_fraction": 0.596580003273155,
+            "alpha_fraction": 0.5965800032731549,
             "peak_hz": 10,
             "window": "rectangular"
           },
@@ -1854,7 +1854,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
             "window": "rectangular"
           },
           {
-            "alpha_fraction": 0.17401056417740632,
+            "alpha_fraction": 0.17401056417740635,
             "peak_hz": 1,
             "window": "hann"
           }
@@ -1863,13 +1863,13 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 16,
         "rejected": true,
         "seed": 6730,
-        "signal_sha256": "2a94869c688dda94296370ef82ef88aab2ef73c35ebb472ed791af970bae5718"
+        "signal_sha256": "7006abe9e0d0bb741a7cdce4ae8b76b3e7b2a7be5f130e9223b42cdbd4658864"
       },
       {
         "amplitude_uV": 250,
         "clean_diagnostic_spectra": [
           {
-            "alpha_fraction": 0.596580003273155,
+            "alpha_fraction": 0.5965800032731549,
             "peak_hz": 10,
             "window": "rectangular"
           },
@@ -1882,12 +1882,12 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "clean_rejected": false,
         "diagnostic_spectra": [
           {
-            "alpha_fraction": 0.0649334628815349,
+            "alpha_fraction": 0.06493346288153491,
             "peak_hz": 1,
             "window": "rectangular"
           },
           {
-            "alpha_fraction": 0.03865891165177685,
+            "alpha_fraction": 0.03865891165177687,
             "peak_hz": 1,
             "window": "hann"
           }
@@ -1896,13 +1896,13 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 16,
         "rejected": true,
         "seed": 6730,
-        "signal_sha256": "c83c891eb28523f7b9c2382f2e948c9a88e71ac16d38b63285a33bc33015b5d9"
+        "signal_sha256": "449d3191e79da5219891335811aa064467d124605f82c73f9b4de309ba53e8e8"
       },
       {
         "amplitude_uV": 30,
         "clean_diagnostic_spectra": [
           {
-            "alpha_fraction": 0.596580003273155,
+            "alpha_fraction": 0.5965800032731549,
             "peak_hz": 10,
             "window": "rectangular"
           },
@@ -1929,13 +1929,13 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 16,
         "rejected": false,
         "seed": 6730,
-        "signal_sha256": "a14a3362625a982a149848cfe23907a2575e78d8db027e08c12979f2456517e8"
+        "signal_sha256": "b1c88fa7858a7853519c4c695b8d7e36a632c6aa537c87c90ea2b24631289d70"
       },
       {
         "amplitude_uV": 100,
         "clean_diagnostic_spectra": [
           {
-            "alpha_fraction": 0.596580003273155,
+            "alpha_fraction": 0.5965800032731549,
             "peak_hz": 10,
             "window": "rectangular"
           },
@@ -1948,7 +1948,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "clean_rejected": false,
         "diagnostic_spectra": [
           {
-            "alpha_fraction": 0.3533091993444734,
+            "alpha_fraction": 0.35330919934447336,
             "peak_hz": 10,
             "window": "rectangular"
           },
@@ -1962,13 +1962,13 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 16,
         "rejected": true,
         "seed": 6730,
-        "signal_sha256": "e8caeff7b51c4c84e5f9bea7091762ac47e7050edf93b73e7049c0a027ce3ba2"
+        "signal_sha256": "b1fade6b469632d24a9b1ccf1da3a8679d7433af294e170d98299cf4c7437e10"
       },
       {
         "amplitude_uV": 250,
         "clean_diagnostic_spectra": [
           {
-            "alpha_fraction": 0.596580003273155,
+            "alpha_fraction": 0.5965800032731549,
             "peak_hz": 10,
             "window": "rectangular"
           },
@@ -1981,12 +1981,12 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "clean_rejected": false,
         "diagnostic_spectra": [
           {
-            "alpha_fraction": 0.1158759314621542,
+            "alpha_fraction": 0.11587593146215422,
             "peak_hz": 30,
             "window": "rectangular"
           },
           {
-            "alpha_fraction": 0.07313492598425168,
+            "alpha_fraction": 0.07313492598425167,
             "peak_hz": 30,
             "window": "hann"
           }
@@ -1995,7 +1995,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 16,
         "rejected": true,
         "seed": 6730,
-        "signal_sha256": "216a50471ac074e6efb1fb5d0d8eef1a2d46188c483b51b9a5f795454b3c6dac"
+        "signal_sha256": "57d92f5cc1b4271de6f256f56498b06e3dd8c41212e7400a98e516dee5f92674"
       },
       {
         "amplitude_uV": 30,
@@ -2006,7 +2006,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
             "window": "rectangular"
           },
           {
-            "alpha_fraction": 0.9249970516378785,
+            "alpha_fraction": 0.9249970516378787,
             "peak_hz": 10,
             "window": "hann"
           }
@@ -2028,7 +2028,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 2,
         "rejected": false,
         "seed": 6731,
-        "signal_sha256": "df7ae702c3ae3d16e18968b519e60ef34bb8c719004cfa1f9381dc632ff5df04"
+        "signal_sha256": "02ac88cf7498ea095260d0b69e3213ea63ca0629c1906864a5df3ea3afaf73f2"
       },
       {
         "amplitude_uV": 100,
@@ -2039,7 +2039,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
             "window": "rectangular"
           },
           {
-            "alpha_fraction": 0.9249970516378785,
+            "alpha_fraction": 0.9249970516378787,
             "peak_hz": 10,
             "window": "hann"
           }
@@ -2052,7 +2052,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
             "window": "rectangular"
           },
           {
-            "alpha_fraction": 0.1763149036704162,
+            "alpha_fraction": 0.17631490367041622,
             "peak_hz": 1,
             "window": "hann"
           }
@@ -2061,7 +2061,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 2,
         "rejected": false,
         "seed": 6731,
-        "signal_sha256": "65b0c4b3999842c8a83e4b73b9060b2220f0c7c99a2d27de206c334cbefa63a6"
+        "signal_sha256": "ce768326a095ab4fbb4188c9386ff77d4f8626cd9fee622b4bbe841769b883a6"
       },
       {
         "amplitude_uV": 250,
@@ -2072,7 +2072,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
             "window": "rectangular"
           },
           {
-            "alpha_fraction": 0.9249970516378785,
+            "alpha_fraction": 0.9249970516378787,
             "peak_hz": 10,
             "window": "hann"
           }
@@ -2094,7 +2094,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 2,
         "rejected": true,
         "seed": 6731,
-        "signal_sha256": "85abc0372ffa160b986a1040a86db55235ab165ffd0c2e551f07e2948e990150"
+        "signal_sha256": "6368045dbb3de646b5d0789434fc61a9241e20f88b3e0512e4e6d979c346b165"
       },
       {
         "amplitude_uV": 30,
@@ -2105,7 +2105,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
             "window": "rectangular"
           },
           {
-            "alpha_fraction": 0.9249970516378785,
+            "alpha_fraction": 0.9249970516378787,
             "peak_hz": 10,
             "window": "hann"
           }
@@ -2127,7 +2127,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 2,
         "rejected": false,
         "seed": 6731,
-        "signal_sha256": "a33ce7fdb24eb2741f10f835f3cfbab590b3f71e76dbec1813a4e174b9e38327"
+        "signal_sha256": "b038a0bcf0eba7c4622d0607ec885c49db948bb7131ea4f2ad6c5e18213de300"
       },
       {
         "amplitude_uV": 100,
@@ -2138,7 +2138,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
             "window": "rectangular"
           },
           {
-            "alpha_fraction": 0.9249970516378785,
+            "alpha_fraction": 0.9249970516378787,
             "peak_hz": 10,
             "window": "hann"
           }
@@ -2160,7 +2160,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 2,
         "rejected": false,
         "seed": 6731,
-        "signal_sha256": "b9fcf4f2385be32ab9c98d90c9f668676978d10db8cc8c9be6b89dc640f11c45"
+        "signal_sha256": "b832696413ef2dd57b507cec96d846bf2240a2a619e4fa5fa102eac536399552"
       },
       {
         "amplitude_uV": 250,
@@ -2171,7 +2171,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
             "window": "rectangular"
           },
           {
-            "alpha_fraction": 0.9249970516378785,
+            "alpha_fraction": 0.9249970516378787,
             "peak_hz": 10,
             "window": "hann"
           }
@@ -2179,12 +2179,12 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "clean_rejected": false,
         "diagnostic_spectra": [
           {
-            "alpha_fraction": 0.07644778167559779,
+            "alpha_fraction": 0.07644778167559778,
             "peak_hz": 1,
             "window": "rectangular"
           },
           {
-            "alpha_fraction": 0.03911437128120125,
+            "alpha_fraction": 0.039114371281201266,
             "peak_hz": 1,
             "window": "hann"
           }
@@ -2193,7 +2193,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 2,
         "rejected": true,
         "seed": 6731,
-        "signal_sha256": "e6cf16198b1f61fa516df1f88d9ca802350d79debddecec8d8818f3f0e4de9d7"
+        "signal_sha256": "92da341390fc0186fbd2a3493a2de05eaa773eab592ddfac4013e359042ae39e"
       },
       {
         "amplitude_uV": 30,
@@ -2204,7 +2204,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
             "window": "rectangular"
           },
           {
-            "alpha_fraction": 0.9249970516378785,
+            "alpha_fraction": 0.9249970516378787,
             "peak_hz": 10,
             "window": "hann"
           }
@@ -2226,7 +2226,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 2,
         "rejected": false,
         "seed": 6731,
-        "signal_sha256": "a393e879246d0e1a8b8c7cfd55b30a66f1ed7d07764b75359914f39afc82cbb2"
+        "signal_sha256": "1f8f06f55d6d816a8dd113d74533b9ff424d3fdf6147cf4620143bef9f559a9f"
       },
       {
         "amplitude_uV": 100,
@@ -2237,7 +2237,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
             "window": "rectangular"
           },
           {
-            "alpha_fraction": 0.9249970516378785,
+            "alpha_fraction": 0.9249970516378787,
             "peak_hz": 10,
             "window": "hann"
           }
@@ -2245,7 +2245,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "clean_rejected": false,
         "diagnostic_spectra": [
           {
-            "alpha_fraction": 0.46412668144773467,
+            "alpha_fraction": 0.4641266814477347,
             "peak_hz": 10,
             "window": "rectangular"
           },
@@ -2259,7 +2259,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 2,
         "rejected": true,
         "seed": 6731,
-        "signal_sha256": "b43ab158657be5c30b60a8513ab49e8854fa3f0889e6f45dca740992461fe1ef"
+        "signal_sha256": "227c818adf88adcaa22ee98c0416bd437b41f97a7a94fa44b0a45ab93aa04373"
       },
       {
         "amplitude_uV": 250,
@@ -2270,7 +2270,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
             "window": "rectangular"
           },
           {
-            "alpha_fraction": 0.9249970516378785,
+            "alpha_fraction": 0.9249970516378787,
             "peak_hz": 10,
             "window": "hann"
           }
@@ -2283,7 +2283,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
             "window": "rectangular"
           },
           {
-            "alpha_fraction": 0.07115370995541272,
+            "alpha_fraction": 0.07115370995541274,
             "peak_hz": 30,
             "window": "hann"
           }
@@ -2292,7 +2292,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 2,
         "rejected": true,
         "seed": 6731,
-        "signal_sha256": "c87558896bc541a4241d8d2043ff0bb10a2432a7da428fa9b5d2768f13647528"
+        "signal_sha256": "5d1af8d9df7b6bae4729515ac4e056329cd3189d0410d7f1d5ac022d2dc08e2f"
       },
       {
         "amplitude_uV": 30,
@@ -2316,7 +2316,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
             "window": "rectangular"
           },
           {
-            "alpha_fraction": 0.5068015237870473,
+            "alpha_fraction": 0.5068015237870475,
             "peak_hz": 10,
             "window": "hann"
           }
@@ -2325,7 +2325,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 8,
         "rejected": false,
         "seed": 6731,
-        "signal_sha256": "f417402bbdc05133207e511fa313e76e8361dc8a7a1b60b3e8ca13776f3b7073"
+        "signal_sha256": "f073dcd20c78ceaece7540cb64c6bc42e6e874eff8a9992f91ee4d645d84d9e9"
       },
       {
         "amplitude_uV": 100,
@@ -2358,7 +2358,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 8,
         "rejected": true,
         "seed": 6731,
-        "signal_sha256": "f8ec2bbf5f7557e6b2e6f8a778bdc776268da477b39e0da1ff440c27163ec6c3"
+        "signal_sha256": "96472a5b7c07108eebbd7774c0675850884a7d06318503ea122f4cdc33caccb2"
       },
       {
         "amplitude_uV": 250,
@@ -2382,7 +2382,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
             "window": "rectangular"
           },
           {
-            "alpha_fraction": 0.06153676863650534,
+            "alpha_fraction": 0.06153676863650533,
             "peak_hz": 1,
             "window": "hann"
           }
@@ -2391,7 +2391,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 8,
         "rejected": true,
         "seed": 6731,
-        "signal_sha256": "73af2153b70e616cbdc510fee2d51bddee11ef6e7916bbd587d8ef608d8ab301"
+        "signal_sha256": "1d84edb6a6b872de1c19414e2ce78073fab2b462535c2e131c3bde2410898163"
       },
       {
         "amplitude_uV": 30,
@@ -2424,7 +2424,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 8,
         "rejected": false,
         "seed": 6731,
-        "signal_sha256": "e100e2e6d91cbdf1cfd50e94e58d2353bd307a868971496e155eb8c6219d5a2a"
+        "signal_sha256": "79cbf85f9835c3556a627cdabf46e6d9aa744ec869baffc9b73503747fbb804a"
       },
       {
         "amplitude_uV": 100,
@@ -2443,7 +2443,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "clean_rejected": false,
         "diagnostic_spectra": [
           {
-            "alpha_fraction": 0.3367760828739154,
+            "alpha_fraction": 0.33677608287391536,
             "peak_hz": 10,
             "window": "rectangular"
           },
@@ -2457,7 +2457,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 8,
         "rejected": false,
         "seed": 6731,
-        "signal_sha256": "1b1e13bc41c28e8cf15d1b077388268b2aa6ff6cb0c1f8956360588788a2ff98"
+        "signal_sha256": "c8ecb71e2ad99421441efc4bca2f3464d91b5f00962b4367967cc113b933a43a"
       },
       {
         "amplitude_uV": 250,
@@ -2481,7 +2481,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
             "window": "rectangular"
           },
           {
-            "alpha_fraction": 0.040104646134469436,
+            "alpha_fraction": 0.04010464613446946,
             "peak_hz": 1,
             "window": "hann"
           }
@@ -2490,7 +2490,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 8,
         "rejected": true,
         "seed": 6731,
-        "signal_sha256": "037174ec4321e26578bcb1fe360caaf7b3254d49cb92d2c6f2b661b6460e0273"
+        "signal_sha256": "ee758dc0bd9e2ddbf941c181dfcc40847c3a73c96fbe187edba658bff8d6d251"
       },
       {
         "amplitude_uV": 30,
@@ -2509,7 +2509,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "clean_rejected": false,
         "diagnostic_spectra": [
           {
-            "alpha_fraction": 0.7417288213861667,
+            "alpha_fraction": 0.7417288213861664,
             "peak_hz": 10,
             "window": "rectangular"
           },
@@ -2523,7 +2523,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 8,
         "rejected": false,
         "seed": 6731,
-        "signal_sha256": "8cc7a174b66ed799eb312e1bd16b7a3654e96aa2063ec03bcc8ffcb34d359436"
+        "signal_sha256": "56cb4c03f6e91fdb8b0675bbaf0775be6e3e6a2217e6a6853e17874089fb056e"
       },
       {
         "amplitude_uV": 100,
@@ -2542,12 +2542,12 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "clean_rejected": false,
         "diagnostic_spectra": [
           {
-            "alpha_fraction": 0.42489389811985867,
+            "alpha_fraction": 0.4248938981198586,
             "peak_hz": 10,
             "window": "rectangular"
           },
           {
-            "alpha_fraction": 0.28748950655061783,
+            "alpha_fraction": 0.28748950655061795,
             "peak_hz": 10,
             "window": "hann"
           }
@@ -2556,7 +2556,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 8,
         "rejected": true,
         "seed": 6731,
-        "signal_sha256": "a94766059e63f5083f5e6001b5154120fa81ae0433ed84b2683aaac9e93ba6d1"
+        "signal_sha256": "ac0b5d4e051d56727aa3a3f32ec359eb7b80ae4d9ffea8bd007cbb1e8b56cfb1"
       },
       {
         "amplitude_uV": 250,
@@ -2580,7 +2580,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
             "window": "rectangular"
           },
           {
-            "alpha_fraction": 0.06963415366105512,
+            "alpha_fraction": 0.06963415366105513,
             "peak_hz": 29,
             "window": "hann"
           }
@@ -2589,7 +2589,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 8,
         "rejected": true,
         "seed": 6731,
-        "signal_sha256": "7a2150f5f1b5aae5c9dbe12d80b5b1440618077a123eaf399ec6022dfe9b802f"
+        "signal_sha256": "d31bb9e3f2e4b54b47b625a896f65b81e3d1318140d7bdc085d942946a09a94b"
       },
       {
         "amplitude_uV": 30,
@@ -2608,7 +2608,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "clean_rejected": false,
         "diagnostic_spectra": [
           {
-            "alpha_fraction": 0.5294589918394195,
+            "alpha_fraction": 0.5294589918394196,
             "peak_hz": 10,
             "window": "rectangular"
           },
@@ -2622,7 +2622,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 16,
         "rejected": false,
         "seed": 6731,
-        "signal_sha256": "ba3ac0f7e16faa0b3c05aaf29122d155d3c6403fa2c56b07954121cf35ffa04d"
+        "signal_sha256": "516f35affdce22f45da8486505123d7e5361f28ab090f0db717ad171c35a5b91"
       },
       {
         "amplitude_uV": 100,
@@ -2641,7 +2641,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "clean_rejected": false,
         "diagnostic_spectra": [
           {
-            "alpha_fraction": 0.23971733749660837,
+            "alpha_fraction": 0.23971733749660845,
             "peak_hz": 1,
             "window": "rectangular"
           },
@@ -2655,7 +2655,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 16,
         "rejected": true,
         "seed": 6731,
-        "signal_sha256": "d14433fa242cce8ee6fbc62f0d2e5e5a6981b164001f2b88f5f7941c81b1b96b"
+        "signal_sha256": "fc9ea45edb6cfd3e9d92e9ba6fcf58e1696275d257520159cf88bb5122d281a7"
       },
       {
         "amplitude_uV": 250,
@@ -2674,7 +2674,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "clean_rejected": false,
         "diagnostic_spectra": [
           {
-            "alpha_fraction": 0.0847277336495237,
+            "alpha_fraction": 0.08472773364952366,
             "peak_hz": 1,
             "window": "rectangular"
           },
@@ -2688,7 +2688,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 16,
         "rejected": true,
         "seed": 6731,
-        "signal_sha256": "030ea072643d5fe9533ec51be560227569b06d6456c897c944f47da1febd6ae9"
+        "signal_sha256": "05f108ac1f0b8d166248ba273e32d10705b87809ec19abf80e4230ed7b366cfe"
       },
       {
         "amplitude_uV": 30,
@@ -2721,7 +2721,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 16,
         "rejected": false,
         "seed": 6731,
-        "signal_sha256": "08185498d095719d4f8761c81dc87ad418b591884ac80f408bfa6afe7875b54c"
+        "signal_sha256": "01b9b1a1fa139e48ef7f4a79ce3864e3fde3e239f16e996e45caba323d2afeeb"
       },
       {
         "amplitude_uV": 100,
@@ -2740,12 +2740,12 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "clean_rejected": false,
         "diagnostic_spectra": [
           {
-            "alpha_fraction": 0.3182238019356875,
+            "alpha_fraction": 0.31822380193568744,
             "peak_hz": 10,
             "window": "rectangular"
           },
           {
-            "alpha_fraction": 0.19703171322516905,
+            "alpha_fraction": 0.1970317132251691,
             "peak_hz": 2,
             "window": "hann"
           }
@@ -2754,7 +2754,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 16,
         "rejected": true,
         "seed": 6731,
-        "signal_sha256": "ebc72c55406f3dd6fdff19ca54be33d1b17facad38ee267e2b75969cb693f66a"
+        "signal_sha256": "4a128cc5d3c998f25b0d132551b33623ccf4cc68026bc8e19db4d353b447bdec"
       },
       {
         "amplitude_uV": 250,
@@ -2773,12 +2773,12 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "clean_rejected": false,
         "diagnostic_spectra": [
           {
-            "alpha_fraction": 0.08719038696886831,
+            "alpha_fraction": 0.08719038696886829,
             "peak_hz": 1,
             "window": "rectangular"
           },
           {
-            "alpha_fraction": 0.04605974767219524,
+            "alpha_fraction": 0.04605974767219527,
             "peak_hz": 1,
             "window": "hann"
           }
@@ -2787,7 +2787,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 16,
         "rejected": true,
         "seed": 6731,
-        "signal_sha256": "a084c27db5238d3a1be45da6816f075f7a19e9c7134b34bdd8a749f4c5abdafc"
+        "signal_sha256": "5b01409abfde8ea9093acf8239f995da188a64fdb0f1c19a93c0e7adfdaa66a7"
       },
       {
         "amplitude_uV": 30,
@@ -2811,7 +2811,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
             "window": "rectangular"
           },
           {
-            "alpha_fraction": 0.45311925080648435,
+            "alpha_fraction": 0.45311925080648424,
             "peak_hz": 10,
             "window": "hann"
           }
@@ -2820,7 +2820,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 16,
         "rejected": false,
         "seed": 6731,
-        "signal_sha256": "4be319b6b136488be06af7b5913862365ea9321acbaf36e04aa4758f09c9ad1c"
+        "signal_sha256": "8f7731e58b842dd872cb49fb8e51b4a1c857ce447ebc947e878022701c5e4b44"
       },
       {
         "amplitude_uV": 100,
@@ -2853,7 +2853,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 16,
         "rejected": true,
         "seed": 6731,
-        "signal_sha256": "5e953b82f7c0c4b8bd428b5d6fed210893a2814440b2bed8c0922c2baa949119"
+        "signal_sha256": "12eab0b07298ebed98b404df190a9dde1a7db2e6a7797ce02e15f2c9a6bdda7c"
       },
       {
         "amplitude_uV": 250,
@@ -2886,7 +2886,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_sd_uV": 16,
         "rejected": true,
         "seed": 6731,
-        "signal_sha256": "ec2d175b4206ec75e8ed547badaa09ee4e960cc85b77083cc4cc32ea625e5e84"
+        "signal_sha256": "fafd9842062d6718b4ec1d2ff6035cf8f2d954024bc50f4918dc0ca00fdfa56f"
       }
     ],
     "method": "Three predeclared noise seeds seed+5000..5002; paired base noise across nine teaching artifacts and matched clean comparator. Fixed rejection threshold, no tuning. Separate RNG from primary epochs. Descriptive finite scenario grid, not population sensitivity or clinical validation.",
@@ -2896,23 +2896,23 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "family": "blink",
         "maximum": -0.06411328201022132,
         "mean_injected_minus_clean": -0.4656232708115021,
-        "minimum": -0.8858826803566773,
+        "minimum": -0.8858826803566775,
         "window": "hann"
       },
       {
         "defined_pairs": 27,
         "family": "blink",
         "maximum": -0.04537764515613285,
-        "mean_injected_minus_clean": -0.4276232436129959,
-        "minimum": -0.8502855593804863,
+        "mean_injected_minus_clean": -0.42762324361299586,
+        "minimum": -0.8502855593804864,
         "window": "rectangular"
       },
       {
         "defined_pairs": 27,
         "family": "muscle",
-        "maximum": -0.017337010755516857,
+        "maximum": -0.01733701075551669,
         "mean_injected_minus_clean": -0.3965709496224103,
-        "minimum": -0.8538433416824658,
+        "minimum": -0.853843341682466,
         "window": "hann"
       },
       {
@@ -2928,14 +2928,14 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "family": "pulse",
         "maximum": -0.12027175574345955,
         "mean_injected_minus_clean": -0.4898011016849507,
-        "minimum": -0.8584868482110731,
+        "minimum": -0.8584868482110734,
         "window": "hann"
       },
       {
         "defined_pairs": 27,
         "family": "pulse",
-        "maximum": -0.084657030233807,
-        "mean_injected_minus_clean": -0.4627212366978526,
+        "maximum": -0.08465703023380688,
+        "mean_injected_minus_clean": -0.46272123669785253,
         "minimum": -0.8345617951857455,
         "window": "rectangular"
       }
@@ -2945,8 +2945,8 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "amplitude_uV": 30,
         "defined_pairs": 3,
         "family": "blink",
-        "maximum": -0.210349521029489,
-        "mean_injected_minus_clean": -0.21430035674229828,
+        "maximum": -0.21034952102948923,
+        "mean_injected_minus_clean": -0.21430035674229833,
         "minimum": -0.21755108365830822,
         "noise_sd_uV": 2,
         "window": "hann"
@@ -2966,8 +2966,8 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "defined_pairs": 3,
         "family": "blink",
         "maximum": -0.06411328201022132,
-        "mean_injected_minus_clean": -0.09493993127146344,
-        "minimum": -0.11526597267368316,
+        "mean_injected_minus_clean": -0.09493993127146337,
+        "minimum": -0.11526597267368305,
         "noise_sd_uV": 16,
         "window": "hann"
       },
@@ -2976,8 +2976,8 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "defined_pairs": 3,
         "family": "blink",
         "maximum": -0.7067268257654019,
-        "mean_injected_minus_clean": -0.7090242374619085,
-        "minimum": -0.7131565689980214,
+        "mean_injected_minus_clean": -0.7090242374619086,
+        "minimum": -0.7131565689980216,
         "noise_sd_uV": 2,
         "window": "hann"
       },
@@ -2995,8 +2995,8 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "amplitude_uV": 100,
         "defined_pairs": 3,
         "family": "blink",
-        "maximum": -0.30712122022545646,
-        "mean_injected_minus_clean": -0.343576080852334,
+        "maximum": -0.3071212202254564,
+        "mean_injected_minus_clean": -0.34357608085233393,
         "minimum": -0.3829067941159908,
         "noise_sd_uV": 16,
         "window": "hann"
@@ -3005,9 +3005,9 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "amplitude_uV": 250,
         "defined_pairs": 3,
         "family": "blink",
-        "maximum": -0.8755810381686838,
-        "mean_injected_minus_clean": -0.8801051242704745,
-        "minimum": -0.8858826803566773,
+        "maximum": -0.8755810381686839,
+        "mean_injected_minus_clean": -0.8801051242704746,
+        "minimum": -0.8858826803566775,
         "noise_sd_uV": 2,
         "window": "hann"
       },
@@ -3017,7 +3017,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "family": "blink",
         "maximum": -0.7162042844848255,
         "mean_injected_minus_clean": -0.7266740305546859,
-        "minimum": -0.7460972675544992,
+        "minimum": -0.7460972675544991,
         "noise_sd_uV": 8,
         "window": "hann"
       },
@@ -3025,9 +3025,9 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "amplitude_uV": 250,
         "defined_pairs": 3,
         "family": "blink",
-        "maximum": -0.4580931857784303,
-        "mean_injected_minus_clean": -0.4784396724643112,
-        "minimum": -0.5182584466416204,
+        "maximum": -0.4580931857784302,
+        "mean_injected_minus_clean": -0.4784396724643111,
+        "minimum": -0.5182584466416202,
         "noise_sd_uV": 16,
         "window": "hann"
       },
@@ -3046,7 +3046,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "defined_pairs": 3,
         "family": "blink",
         "maximum": -0.08968434254398205,
-        "mean_injected_minus_clean": -0.11325159554538373,
+        "mean_injected_minus_clean": -0.11325159554538371,
         "minimum": -0.13199236250401547,
         "noise_sd_uV": 8,
         "window": "rectangular"
@@ -3056,8 +3056,8 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "defined_pairs": 3,
         "family": "blink",
         "maximum": -0.04537764515613285,
-        "mean_injected_minus_clean": -0.07358280071409207,
-        "minimum": -0.09380201269694444,
+        "mean_injected_minus_clean": -0.07358280071409203,
+        "minimum": -0.09380201269694433,
         "noise_sd_uV": 16,
         "window": "rectangular"
       },
@@ -3066,7 +3066,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "defined_pairs": 3,
         "family": "blink",
         "maximum": -0.5809042912912595,
-        "mean_injected_minus_clean": -0.5836023424787102,
+        "mean_injected_minus_clean": -0.5836023424787101,
         "minimum": -0.5880225463964455,
         "noise_sd_uV": 2,
         "window": "rectangular"
@@ -3075,9 +3075,9 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "amplitude_uV": 100,
         "defined_pairs": 3,
         "family": "blink",
-        "maximum": -0.48009783906311904,
+        "maximum": -0.4800978390631191,
         "mean_injected_minus_clean": -0.5001694641933074,
-        "minimum": -0.5180318779247861,
+        "minimum": -0.518031877924786,
         "noise_sd_uV": 8,
         "window": "rectangular"
       },
@@ -3085,9 +3085,9 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "amplitude_uV": 100,
         "defined_pairs": 3,
         "family": "blink",
-        "maximum": -0.29589222013753896,
-        "mean_injected_minus_clean": -0.32904577327378465,
-        "minimum": -0.3502909872391732,
+        "maximum": -0.295892220137539,
+        "mean_injected_minus_clean": -0.3290457732737846,
+        "minimum": -0.35029098723917307,
         "noise_sd_uV": 16,
         "window": "rectangular"
       },
@@ -3096,8 +3096,8 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "defined_pairs": 3,
         "family": "blink",
         "maximum": -0.8467856374416194,
-        "mean_injected_minus_clean": -0.8491159989681487,
-        "minimum": -0.8502855593804863,
+        "mean_injected_minus_clean": -0.8491159989681488,
+        "minimum": -0.8502855593804864,
         "noise_sd_uV": 2,
         "window": "rectangular"
       },
@@ -3116,7 +3116,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "defined_pairs": 3,
         "family": "blink",
         "maximum": -0.5269256351043582,
-        "mean_injected_minus_clean": -0.5321367543858516,
+        "mean_injected_minus_clean": -0.5321367543858515,
         "minimum": -0.5378380876615765,
         "noise_sd_uV": 16,
         "window": "rectangular"
@@ -3125,9 +3125,9 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "amplitude_uV": 30,
         "defined_pairs": 3,
         "family": "muscle",
-        "maximum": -0.12381642709531204,
-        "mean_injected_minus_clean": -0.13243634140755348,
-        "minimum": -0.14150672312609358,
+        "maximum": -0.12381642709531215,
+        "mean_injected_minus_clean": -0.13243634140755356,
+        "minimum": -0.1415067231260938,
         "noise_sd_uV": 2,
         "window": "hann"
       },
@@ -3136,7 +3136,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "defined_pairs": 3,
         "family": "muscle",
         "maximum": -0.06811026461500858,
-        "mean_injected_minus_clean": -0.09134439006765838,
+        "mean_injected_minus_clean": -0.09134439006765831,
         "minimum": -0.10848305869230412,
         "noise_sd_uV": 8,
         "window": "hann"
@@ -3145,9 +3145,9 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "amplitude_uV": 30,
         "defined_pairs": 3,
         "family": "muscle",
-        "maximum": -0.017337010755516857,
-        "mean_injected_minus_clean": -0.03919159829560979,
-        "minimum": -0.051033682644141154,
+        "maximum": -0.01733701075551669,
+        "mean_injected_minus_clean": -0.039191598295609774,
+        "minimum": -0.051033682644141265,
         "noise_sd_uV": 16,
         "window": "hann"
       },
@@ -3155,9 +3155,9 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "amplitude_uV": 100,
         "defined_pairs": 3,
         "family": "muscle",
-        "maximum": -0.5922508578896043,
-        "mean_injected_minus_clean": -0.59984524528603,
-        "minimum": -0.610090327042624,
+        "maximum": -0.5922508578896042,
+        "mean_injected_minus_clean": -0.5998452452860301,
+        "minimum": -0.6100903270426242,
         "noise_sd_uV": 2,
         "window": "hann"
       },
@@ -3165,8 +3165,8 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "amplitude_uV": 100,
         "defined_pairs": 3,
         "family": "muscle",
-        "maximum": -0.4448288946940277,
-        "mean_injected_minus_clean": -0.4646344135545963,
+        "maximum": -0.44482889469402764,
+        "mean_injected_minus_clean": -0.4646344135545962,
         "minimum": -0.47873866676117643,
         "noise_sd_uV": 8,
         "window": "hann"
@@ -3175,8 +3175,8 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "amplitude_uV": 100,
         "defined_pairs": 3,
         "family": "muscle",
-        "maximum": -0.22706463635171148,
-        "mean_injected_minus_clean": -0.2552383647239156,
+        "maximum": -0.2270646363517113,
+        "mean_injected_minus_clean": -0.25523836472391553,
         "minimum": -0.2869294036186333,
         "noise_sd_uV": 16,
         "window": "hann"
@@ -3186,8 +3186,8 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "defined_pairs": 3,
         "family": "muscle",
         "maximum": -0.8418725163305558,
-        "mean_injected_minus_clean": -0.8470362963017395,
-        "minimum": -0.8538433416824658,
+        "mean_injected_minus_clean": -0.8470362963017396,
+        "minimum": -0.853843341682466,
         "noise_sd_uV": 2,
         "window": "hann"
       },
@@ -3195,7 +3195,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "amplitude_uV": 250,
         "defined_pairs": 3,
         "family": "muscle",
-        "maximum": -0.681119539677184,
+        "maximum": -0.6811195396771839,
         "mean_injected_minus_clean": -0.6937467814376539,
         "minimum": -0.7119297725376302,
         "noise_sd_uV": 8,
@@ -3205,9 +3205,9 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "amplitude_uV": 250,
         "defined_pairs": 3,
         "family": "muscle",
-        "maximum": -0.4228085722036515,
-        "mean_injected_minus_clean": -0.4456651155269359,
-        "minimum": -0.48378243230914547,
+        "maximum": -0.42280857220365137,
+        "mean_injected_minus_clean": -0.44566511552693583,
+        "minimum": -0.4837824323091455,
         "noise_sd_uV": 16,
         "window": "hann"
       },
@@ -3226,8 +3226,8 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "defined_pairs": 3,
         "family": "muscle",
         "maximum": -0.047323833955363104,
-        "mean_injected_minus_clean": -0.06274352874727118,
-        "minimum": -0.07514510055086776,
+        "mean_injected_minus_clean": -0.0627435287472713,
+        "minimum": -0.0751451005508681,
         "noise_sd_uV": 8,
         "window": "rectangular"
       },
@@ -3236,7 +3236,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "defined_pairs": 3,
         "family": "muscle",
         "maximum": -0.020275711372981342,
-        "mean_injected_minus_clean": -0.035835046334904454,
+        "mean_injected_minus_clean": -0.03583504633490442,
         "minimum": -0.0479347975178096,
         "noise_sd_uV": 16,
         "window": "rectangular"
@@ -3245,9 +3245,9 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "amplitude_uV": 100,
         "defined_pairs": 3,
         "family": "muscle",
-        "maximum": -0.44868775707616915,
+        "maximum": -0.4486877570761692,
         "mean_injected_minus_clean": -0.45644266239017856,
-        "minimum": -0.4626066596083495,
+        "minimum": -0.46260665960834946,
         "noise_sd_uV": 2,
         "window": "rectangular"
       },
@@ -3257,7 +3257,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "family": "muscle",
         "maximum": -0.36098314794497977,
         "mean_injected_minus_clean": -0.38069173636126963,
-        "minimum": -0.3919800238171758,
+        "minimum": -0.39198002381717584,
         "noise_sd_uV": 8,
         "window": "rectangular"
       },
@@ -3265,8 +3265,8 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "amplitude_uV": 100,
         "defined_pairs": 3,
         "family": "muscle",
-        "maximum": -0.21390675045336344,
-        "mean_injected_minus_clean": -0.23455220274609376,
+        "maximum": -0.21390675045336316,
+        "mean_injected_minus_clean": -0.23455220274609365,
         "minimum": -0.2464790538562363,
         "noise_sd_uV": 16,
         "window": "rectangular"
@@ -3296,7 +3296,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "defined_pairs": 3,
         "family": "muscle",
         "maximum": -0.47721676846789896,
-        "mean_injected_minus_clean": -0.4810227977229853,
+        "mean_injected_minus_clean": -0.48102279772298523,
         "minimum": -0.48514755289005607,
         "noise_sd_uV": 16,
         "window": "rectangular"
@@ -3306,8 +3306,8 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "defined_pairs": 3,
         "family": "pulse",
         "maximum": -0.32188253401383093,
-        "mean_injected_minus_clean": -0.32784828027475293,
-        "minimum": -0.3341216987605089,
+        "mean_injected_minus_clean": -0.327848280274753,
+        "minimum": -0.3341216987605091,
         "noise_sd_uV": 2,
         "window": "hann"
       },
@@ -3315,9 +3315,9 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "amplitude_uV": 30,
         "defined_pairs": 3,
         "family": "pulse",
-        "maximum": -0.24812782705147352,
-        "mean_injected_minus_clean": -0.2507228672796311,
-        "minimum": -0.2530171128152646,
+        "maximum": -0.2481278270514734,
+        "mean_injected_minus_clean": -0.250722867279631,
+        "minimum": -0.2530171128152645,
         "noise_sd_uV": 8,
         "window": "hann"
       },
@@ -3326,8 +3326,8 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "defined_pairs": 3,
         "family": "pulse",
         "maximum": -0.12027175574345955,
-        "mean_injected_minus_clean": -0.12385432281156945,
-        "minimum": -0.1284677875254155,
+        "mean_injected_minus_clean": -0.1238543228115694,
+        "minimum": -0.12846778752541543,
         "noise_sd_uV": 16,
         "window": "hann"
       },
@@ -3337,7 +3337,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "family": "pulse",
         "maximum": -0.7356177764916321,
         "mean_injected_minus_clean": -0.7405046019814284,
-        "minimum": -0.7486821479674624,
+        "minimum": -0.7486821479674625,
         "noise_sd_uV": 2,
         "window": "hann"
       },
@@ -3347,7 +3347,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "family": "pulse",
         "maximum": -0.5850244132878274,
         "mean_injected_minus_clean": -0.5967036585828448,
-        "minimum": -0.6085444703273317,
+        "minimum": -0.6085444703273316,
         "noise_sd_uV": 8,
         "window": "hann"
       },
@@ -3355,8 +3355,8 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "amplitude_uV": 100,
         "defined_pairs": 3,
         "family": "pulse",
-        "maximum": -0.34137692380035434,
-        "mean_injected_minus_clean": -0.3626140973808777,
+        "maximum": -0.3413769238003541,
+        "mean_injected_minus_clean": -0.3626140973808776,
         "minimum": -0.38937694567535,
         "noise_sd_uV": 16,
         "window": "hann"
@@ -3366,8 +3366,8 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "defined_pairs": 3,
         "family": "pulse",
         "maximum": -0.8461582138421442,
-        "mean_injected_minus_clean": -0.8514835270656577,
-        "minimum": -0.8584868482110731,
+        "mean_injected_minus_clean": -0.8514835270656578,
+        "minimum": -0.8584868482110734,
         "noise_sd_uV": 2,
         "window": "hann"
       },
@@ -3385,9 +3385,9 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "amplitude_uV": 250,
         "defined_pairs": 3,
         "family": "pulse",
-        "maximum": -0.42791374962258943,
+        "maximum": -0.4279137496225893,
         "mean_injected_minus_clean": -0.45482886242842446,
-        "minimum": -0.4893518103079003,
+        "minimum": -0.48935181030790037,
         "noise_sd_uV": 16,
         "window": "hann"
       },
@@ -3397,7 +3397,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "family": "pulse",
         "maximum": -0.21033507901034532,
         "mean_injected_minus_clean": -0.2126864699243711,
-        "minimum": -0.2149243517513968,
+        "minimum": -0.21492435175139668,
         "noise_sd_uV": 2,
         "window": "rectangular"
       },
@@ -3415,9 +3415,9 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "amplitude_uV": 30,
         "defined_pairs": 3,
         "family": "pulse",
-        "maximum": -0.084657030233807,
-        "mean_injected_minus_clean": -0.09886927962572754,
-        "minimum": -0.1069762371096315,
+        "maximum": -0.08465703023380688,
+        "mean_injected_minus_clean": -0.09886927962572745,
+        "minimum": -0.10697623710963133,
         "noise_sd_uV": 16,
         "window": "rectangular"
       },
@@ -3446,8 +3446,8 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "defined_pairs": 3,
         "family": "pulse",
         "maximum": -0.372829765199026,
-        "mean_injected_minus_clean": -0.37448880278446856,
-        "minimum": -0.37623795857776154,
+        "mean_injected_minus_clean": -0.3744888027844685,
+        "minimum": -0.37623795857776143,
         "noise_sd_uV": 16,
         "window": "rectangular"
       },
@@ -3475,8 +3475,8 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "amplitude_uV": 250,
         "defined_pairs": 3,
         "family": "pulse",
-        "maximum": -0.5115487914440379,
-        "mean_injected_minus_clean": -0.5187598942611454,
+        "maximum": -0.5115487914440378,
+        "mean_injected_minus_clean": -0.5187598942611453,
         "minimum": -0.5293882884237028,
         "noise_sd_uV": 16,
         "window": "rectangular"
@@ -3587,9 +3587,9 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
       "artifact_injected": 4,
       "artifact_true_negatives": 12,
       "artifact_true_positives": 4,
-      "hann_mean_alpha_fraction": 0.5445426197932012,
+      "hann_mean_alpha_fraction": 0.5445426197932011,
       "hann_mean_peak_hz": 10,
-      "mean_alpha_fraction": 0.6285293325330541,
+      "mean_alpha_fraction": 0.6285293325330542,
       "mean_peak_hz": 10,
       "noise_sd_uV": 16,
       "rejected": 4,
@@ -3635,13 +3635,13 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
     "estimates": [
       {
         "absolute_peak_error_hz": 0.3000000000000007,
-        "far_grid_fraction": 0.06283966699555599,
+        "far_grid_fraction": 0.06283966699555595,
         "peak_hz": 10,
         "window": "rectangular"
       },
       {
         "absolute_peak_error_hz": 0.3000000000000007,
-        "far_grid_fraction": 2.601673546983743e-05,
+        "far_grid_fraction": 2.6016735469837453e-05,
         "peak_hz": 10,
         "window": "hann"
       }
@@ -3691,8 +3691,31 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
     ],
     "interpretation": "Noiseless off-bin probe on the fixed integer-Hz evaluation grid; a fractional frequency is not recovered exactly and Hann suppression is not disease classification.",
     "noise_sd": 0
+  },
+  "welch_transition_probe": {
+    "generator": "Original noiseless two-second unit-amplitude signal: 10 Hz in first second, 20 Hz in second. Overlapping segment peaks are dependent diagnostics, not independent replicates or a change-point detector.",
+    "summary": {
+      "alpha_fraction": 0.48854457509648236,
+      "covered_samples": 256,
+      "discarded_tail_samples": 0,
+      "method": "Average independently demeaned one-second Hann periodograms with floor(fs/2) overlap; evaluate fixed 1\u201340 Hz grid only. Alpha fraction uses this grid, not total Nyquist power. Discarded tail explicit; no fitted window or clinical interpretation.",
+      "overlap_samples": 64,
+      "peak_hz": 10,
+      "segment_peak_hz": [
+        10,
+        10,
+        20
+      ],
+      "segment_samples": 128,
+      "segment_starts_samples": [
+        0,
+        64,
+        128
+      ],
+      "segments": 3
+    }
   }
 }
 ```
 
-Result SHA-256: `ae7faef7f58c1bef6c62ec7109c0504cd8e539bac207bd0692b38cc119188a70`
+Result SHA-256: `0e4d9ddeadcc04e94f6eb7087685702598bff51939b833c57ef0af4aa6dbbbdb`

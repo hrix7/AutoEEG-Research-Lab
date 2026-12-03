@@ -114,3 +114,9 @@ Overlapping Hann/Welch comparison. Accepted epochs now also use averaged one-sec
 Spectral inputs reject boolean and nonnumeric values explicitly instead of coercion or incidental TypeError.
 
 Next: retain predeclared comparisons; verify public release provenance before data integration.
+
+## 2026-12-03
+
+Expose dependent overlapping segment peak frequencies and start samples; original fixed 10-to-20 Hz noiseless transition probe shows temporal structure hidden by an averaged spectrum. Not uncertainty or change-point inference. Primary synthetic generators/seeds unchanged.
+
+Next: review model assumptions and documented public release provenance before integration.

@@ -116,3 +116,11 @@ Spectral inputs reject boolean and nonnumeric values explicitly instead of coerc
 Next: retain predeclared comparisons; verify public release provenance before data integration.
 
 Validation: 42 full-suite tests passed before publication; pipeline generation and independent --verify passed. Scoped diff and whitespace checks passed. Workflows unchanged; existing workflow policy tests passed. No real patient data, holdout tuning or clinical claims.
+
+## 2026-12-03
+
+Expose dependent overlapping segment peak frequencies and start samples; original fixed 10-to-20 Hz noiseless transition probe shows temporal structure hidden by an averaged spectrum. Not uncertainty or change-point inference. Primary synthetic generators/seeds unchanged.
+
+Next: review model assumptions and documented public release provenance before integration.
+
+Validation: 43 full-suite tests passed before publication. Generated artifacts and independent pipeline --verify matched; new analytic regression fixture passed. Scoped diff/whitespace checks and existing workflow policy tests passed. Workflows, action pins and permissions unchanged. No patient data, paid resources, tuning on holdout data or clinical validation claim.

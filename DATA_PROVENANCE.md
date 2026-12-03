@@ -17,3 +17,9 @@ November 30 numerical correction: Normalize DFT magnitude before squaring, divid
 
 
 December 1 method extension: Accepted epochs now also use averaged one-second Hann periodograms with floor(fs/2) overlap on fixed 1–40 Hz evaluation grid. Demean each segment; explicit helper segment/tail accounting, null zero-power summaries; no window selection or primary rejection changes. Primary generated inputs and source seeds unchanged.
+
+## 2026-12-03
+
+Expose dependent overlapping segment peak frequencies and start samples; original fixed 10-to-20 Hz noiseless transition probe shows temporal structure hidden by an averaged spectrum. Not uncertainty or change-point inference. Primary synthetic generators/seeds unchanged.
+
+Next: review model assumptions and documented public release provenance before integration.
