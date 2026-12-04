@@ -120,3 +120,9 @@ Next: retain predeclared comparisons; verify public release provenance before da
 Expose dependent overlapping segment peak frequencies and start samples; original fixed 10-to-20 Hz noiseless transition probe shows temporal structure hidden by an averaged spectrum. Not uncertainty or change-point inference. Primary synthetic generators/seeds unchanged.
 
 Next: review model assumptions and documented public release provenance before integration.
+
+## 2026-12-04
+
+Added an independent Parseval energy-conservation oracle across rectangular/Hann windows, including separately computed DC/Nyquist edge contributions. Production method unchanged.
+
+Next: continue meaningful numerical/model checks and reviewed public-data prerequisites; no parameter/seed churn.

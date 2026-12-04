@@ -124,3 +124,11 @@ Expose dependent overlapping segment peak frequencies and start samples; origina
 Next: review model assumptions and documented public release provenance before integration.
 
 Validation: 43 full-suite tests passed before publication. Generated artifacts and independent pipeline --verify matched; new analytic regression fixture passed. Scoped diff/whitespace checks and existing workflow policy tests passed. Workflows, action pins and permissions unchanged. No patient data, paid resources, tuning on holdout data or clinical validation claim.
+
+## 2026-12-04
+
+Added an independent Parseval energy-conservation oracle across rectangular/Hann windows, including separately computed DC/Nyquist edge contributions. Production method unchanged.
+
+Next: continue meaningful numerical/model checks and reviewed public-data prerequisites; no parameter/seed churn.
+
+Validation: 44 full tests passed, including the new independent regression fixture(s). Pipeline generation and independent --verify passed before publication. Scoped source/test diff and whitespace checks passed; existing workflow policy tests passed. Workflows/pins/permissions unchanged. No seeds, scientific acceptance criteria, primary data or holdout sets changed; no clinical claim.
